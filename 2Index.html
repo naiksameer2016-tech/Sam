@@ -1,0 +1,1846 @@
+<!DOCTYPE html>
+<!-- saved from url=(0108)file:///Users/SAM/Downloads/A%20Journey%20Written%20in%20Stars%20&%20Ink%20%E2%80%94%20Happy%20Birthday.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Journey Written in Stars &amp; Ink — Happy Birthday</title>
+  <!-- Tailwind CSS -->
+  <script src="file:///Users/SAM/Downloads/A%20Journey%20Written%20in%20Stars%20&amp;%20Ink%20%E2%80%94%20Happy%20Birthday_files/saved_resource"></script>
+  <!-- Google Fonts: Playfair Display, Cormorant Garamond, Plus Jakarta Sans, Rozha One, Noto Serif Devanagari, Great Vibes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+  <link href="file:///Users/SAM/Downloads/A%20Journey%20Written%20in%20Stars%20&amp;%20Ink%20%E2%80%94%20Happy%20Birthday_files/css2" rel="stylesheet">
+
+  <style>
+    :root {
+      --gold: #f3c677;
+      --rose: #ff6b8b;
+      --midnight: #0B0914;
+      --parchment: #fdf6e9;
+      --crimson: #9e1b32;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+      background-color: #0B0914;
+      color: #f8fafc;
+      transition: background-color 0.9s ease, color 0.7s ease;
+    }
+
+    .font-script {
+      font-family: 'Great Vibes', cursive;
+    }
+
+    .font-serif-editorial {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .font-letter {
+      font-family: 'Cormorant Garamond', serif;
+    }
+
+    .font-devanagari-title {
+      font-family: 'Rozha One', 'Noto Serif Devanagari', serif;
+    }
+
+    .font-devanagari-body {
+      font-family: 'Noto Serif Devanagari', 'Cormorant Garamond', serif;
+    }
+
+    /* Stage Themes */
+    body.theme-stage-1 {
+      background: radial-gradient(circle at 50% 25%, #1d1536 0%, #0B0914 75%);
+      color: #f8fafc;
+    }
+
+    body.theme-stage-2 {
+      background: linear-gradient(135deg, #fdf3e7 0%, #f7e3d4 50%, #efd2c6 100%);
+      color: #3a261d;
+    }
+
+    body.theme-stage-3 {
+      background: radial-gradient(circle at 50% 20%, #2d1418 0%, #16090b 85%);
+      color: #f9ebd2;
+    }
+
+    body.theme-stage-4 {
+      background: linear-gradient(160deg, #1b1528 0%, #2e1d3b 50%, #191224 100%);
+      color: #f6eefa;
+    }
+
+    body.theme-stage-5 {
+      background: radial-gradient(circle at 50% 30%, #2b1d12 0%, #120b07 80%);
+      color: #fff6e5;
+    }
+
+    /* Vinyl Spin Animation */
+    @keyframes spinVinyl {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    .vinyl-spinning {
+      animation: spinVinyl 6s linear infinite;
+    }
+
+    /* Equalizer Bars */
+    @keyframes eqBounce {
+      0%, 100% { height: 4px; }
+      50% { height: 16px; }
+    }
+
+    .eq-bar {
+      width: 3px;
+      background: linear-gradient(to top, #ff6b8b, #f3c677);
+      border-radius: 99px;
+      height: 4px;
+    }
+
+    .eq-playing .eq-bar:nth-child(1) { animation: eqBounce 0.7s ease-in-out infinite; }
+    .eq-playing .eq-bar:nth-child(2) { animation: eqBounce 0.5s ease-in-out infinite 0.15s; }
+    .eq-playing .eq-bar:nth-child(3) { animation: eqBounce 0.8s ease-in-out infinite 0.3s; }
+    .eq-playing .eq-bar:nth-child(4) { animation: eqBounce 0.6s ease-in-out infinite 0.1s; }
+
+    /* Polaroid 3D Flip */
+    .perspective-1000 {
+      perspective: 1000px;
+    }
+    .preserve-3d {
+      transform-style: preserve-3d;
+      transition: transform 0.8s cubic-bezier(0.23, 1, 0.32, 1);
+    }
+    .backface-hidden {
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+    }
+    .rotate-y-180 {
+      transform: rotateY(180deg);
+    }
+    .polaroid-flipped .preserve-3d {
+      transform: rotateY(180deg);
+    }
+
+    /* Upright 90deg clockwise rotation for sideways baby photo */
+    .rotate-photo-upright {
+      transform: rotate(90deg) scale(1.38);
+      transform-origin: center center;
+    }
+
+    /* Wax Seal Pulse */
+    @keyframes sealGlow {
+      0%, 100% { box-shadow: 0 0 18px rgba(185, 28, 56, 0.6), inset 0 2px 6px rgba(255,255,255,0.25); }
+      50% { box-shadow: 0 0 32px rgba(243, 198, 119, 0.75), inset 0 2px 8px rgba(255,255,255,0.35); }
+    }
+    .wax-seal {
+      background: radial-gradient(circle at 35% 35%, #c92a42, #7f1122 80%);
+      animation: sealGlow 3s infinite ease-in-out;
+    }
+
+    /* Floating Petals */
+    @keyframes floatPetal {
+      0% {
+        transform: translateY(-10vh) rotate(0deg) translateX(0px);
+        opacity: 0;
+      }
+      15% { opacity: 0.85; }
+      85% { opacity: 0.85; }
+      100% {
+        transform: translateY(105vh) rotate(360deg) translateX(40px);
+        opacity: 0;
+      }
+    }
+    .petal {
+      position: fixed;
+      top: -20px;
+      pointer-events: none;
+      z-index: 5;
+      animation: floatPetal linear infinite;
+    }
+
+    /* Candle Flame Flicker */
+    @keyframes flicker {
+      0%, 100% { transform: scale(1) rotate(-2deg); opacity: 0.95; }
+      25% { transform: scale(1.08, 0.94) rotate(2deg); opacity: 1; }
+      50% { transform: scale(0.95, 1.06) rotate(-1deg); opacity: 0.9; }
+      75% { transform: scale(1.05, 0.96) rotate(3deg); opacity: 1; }
+    }
+    .candle-flame {
+      transform-origin: bottom center;
+      animation: flicker 0.45s infinite alternate ease-in-out;
+      background: radial-gradient(ellipse at bottom, #fff7cc 0%, #ffbe3b 45%, #ff5e3a 85%, transparent 100%);
+      box-shadow: 0 0 18px #ffae34, 0 0 35px rgba(255, 110, 64, 0.6);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: rgba(0, 0, 0, 0.15);
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(243, 198, 119, 0.45);
+      border-radius: 99px;
+    }
+
+    /* Smooth Stage Transition */
+    .stage-section {
+      display: none;
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+    .stage-section.active {
+      display: block;
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.inset-x-0{left:0px;right:0px}.bottom-3{bottom:0.75rem}.bottom-4{bottom:1rem}.left-1\/2{left:50%}.left-4{left:1rem}.right-3{right:0.75rem}.right-4{right:1rem}.top-0{top:0px}.top-20{top:5rem}.top-3{top:0.75rem}.bottom-2{bottom:0.5rem}.right-2{right:0.5rem}.z-0{z-index:0}.z-10{z-index:10}.z-20{z-index:20}.z-30{z-index:30}.z-40{z-index:40}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.my-auto{margin-top:auto;margin-bottom:auto}.mb-1{margin-bottom:0.25rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-\[-10px\]{margin-bottom:-10px}.mt-1{margin-top:0.25rem}.mt-8{margin-top:2rem}.mt-0\.5{margin-top:0.125rem}.mt-4{margin-top:1rem}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-10{height:2.5rem}.h-11{height:2.75rem}.h-14{height:3.5rem}.h-16{height:4rem}.h-2{height:0.5rem}.h-24{height:6rem}.h-28{height:7rem}.h-3{height:0.75rem}.h-3\.5{height:0.875rem}.h-7{height:1.75rem}.h-8{height:2rem}.h-9{height:2.25rem}.h-\[340px\]{height:340px}.h-full{height:100%}.h-64{height:16rem}.h-\[390px\]{height:390px}.max-h-\[88vh\]{max-height:88vh}.max-h-\[90vh\]{max-height:90vh}.min-h-\[180px\]{min-height:180px}.min-h-\[calc\(100vh-70px\)\]{min-height:calc(100vh - 70px)}.min-h-screen{min-height:100vh}.w-10{width:2.5rem}.w-11{width:2.75rem}.w-2{width:0.5rem}.w-24{width:6rem}.w-3{width:0.75rem}.w-3\.5{width:0.875rem}.w-4{width:1rem}.w-48{width:12rem}.w-5{width:1.25rem}.w-64{width:16rem}.w-72{width:18rem}.w-8{width:2rem}.w-9{width:2.25rem}.w-full{width:100%}.min-w-0{min-width:0px}.max-w-2xl{max-width:42rem}.max-w-3xl{max-width:48rem}.max-w-4xl{max-width:56rem}.max-w-6xl{max-width:72rem}.max-w-lg{max-width:32rem}.max-w-sm{max-width:24rem}.max-w-xl{max-width:36rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.-translate-y-2{--tw-translate-y:-0.5rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.-translate-y-3{--tw-translate-y:-0.75rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.translate-y-0{--tw-translate-y:0px;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.-rotate-90{--tw-rotate:-90deg;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.transform{transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes bounce{0%, 100%{transform:translateY(-25%);animation-timing-function:cubic-bezier(0.8,0,1,1)}50%{transform:none;animation-timing-function:cubic-bezier(0,0,0.2,1)}}.animate-bounce{animation:bounce 1s infinite}@keyframes ping{75%, 100%{transform:scale(2);opacity:0}}.animate-ping{animation:ping 1s cubic-bezier(0, 0, 0.2, 1) infinite}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite}.cursor-pointer{cursor:pointer}.cursor-not-allowed{cursor:not-allowed}.touch-none{touch-action:none}.select-none{-webkit-user-select:none;user-select:none}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-end{align-items:flex-end}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-0\.5{gap:0.125rem}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.gap-6{gap:1.5rem}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.space-y-8 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(2rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(2rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.whitespace-nowrap{white-space:nowrap}.whitespace-pre-line{white-space:pre-line}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded-xl{border-radius:0.75rem}.rounded-b-3xl{border-bottom-right-radius:1.5rem;border-bottom-left-radius:1.5rem}.rounded-t-2xl{border-top-left-radius:1rem;border-top-right-radius:1rem}.rounded-t-3xl{border-top-left-radius:1.5rem;border-top-right-radius:1.5rem}.rounded-t-md{border-top-left-radius:0.375rem;border-top-right-radius:0.375rem}.border{border-width:1px}.border-2{border-width:2px}.border-4{border-width:4px}.border-b{border-bottom-width:1px}.border-b-4{border-bottom-width:4px}.border-t{border-top-width:1px}.border-t-4{border-top-width:4px}.border-amber-200\/15{border-color:rgb(253 230 138 / 0.15)}.border-amber-300\/25{border-color:rgb(252 211 77 / 0.25)}.border-amber-300\/30{border-color:rgb(252 211 77 / 0.3)}.border-amber-300\/35{border-color:rgb(252 211 77 / 0.35)}.border-amber-300\/40{border-color:rgb(252 211 77 / 0.4)}.border-amber-300\/50{border-color:rgb(252 211 77 / 0.5)}.border-amber-900\/10{border-color:rgb(120 53 15 / 0.1)}.border-amber-900\/15{border-color:rgb(120 53 15 / 0.15)}.border-amber-900\/20{border-color:rgb(120 53 15 / 0.2)}.border-black{--tw-border-opacity:1;border-color:rgb(0 0 0 / var(--tw-border-opacity, 1))}.border-purple-300\/30{border-color:rgb(216 180 254 / 0.3)}.border-rose-300\/30{border-color:rgb(253 164 175 / 0.3)}.border-rose-300\/35{border-color:rgb(253 164 175 / 0.35)}.border-rose-400{--tw-border-opacity:1;border-color:rgb(251 113 133 / var(--tw-border-opacity, 1))}.border-rose-400\/30{border-color:rgb(251 113 133 / 0.3)}.border-rose-400\/50{border-color:rgb(251 113 133 / 0.5)}.border-rose-950\/60{border-color:rgb(76 5 25 / 0.6)}.border-white\/10{border-color:rgb(255 255 255 / 0.1)}.border-white\/15{border-color:rgb(255 255 255 / 0.15)}.border-white\/20{border-color:rgb(255 255 255 / 0.2)}.border-white\/40{border-color:rgb(255 255 255 / 0.4)}.border-purple-200\/20{border-color:rgb(233 213 255 / 0.2)}.border-rose-300\/60{border-color:rgb(253 164 175 / 0.6)}.bg-\[\#07050f\]\/85{background-color:rgb(7 5 15 / 0.85)}.bg-\[\#130e1f\]\/90{background-color:rgb(19 14 31 / 0.9)}.bg-\[\#181226\]{--tw-bg-opacity:1;background-color:rgb(24 18 38 / var(--tw-bg-opacity, 1))}.bg-\[\#2d1b12\]{--tw-bg-opacity:1;background-color:rgb(45 27 18 / var(--tw-bg-opacity, 1))}.bg-\[\#fdf6e9\]{--tw-bg-opacity:1;background-color:rgb(253 246 233 / var(--tw-bg-opacity, 1))}.bg-amber-300{--tw-bg-opacity:1;background-color:rgb(252 211 77 / var(--tw-bg-opacity, 1))}.bg-amber-300\/10{background-color:rgb(252 211 77 / 0.1)}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36 / var(--tw-bg-opacity, 1))}.bg-amber-400\/15{background-color:rgb(251 191 36 / 0.15)}.bg-amber-900\/10{background-color:rgb(120 53 15 / 0.1)}.bg-black\/25{background-color:rgb(0 0 0 / 0.25)}.bg-black\/30{background-color:rgb(0 0 0 / 0.3)}.bg-black\/40{background-color:rgb(0 0 0 / 0.4)}.bg-black\/65{background-color:rgb(0 0 0 / 0.65)}.bg-black\/75{background-color:rgb(0 0 0 / 0.75)}.bg-purple-400\/15{background-color:rgb(192 132 252 / 0.15)}.bg-rose-400{--tw-bg-opacity:1;background-color:rgb(251 113 133 / var(--tw-bg-opacity, 1))}.bg-rose-500\/15{background-color:rgb(244 63 94 / 0.15)}.bg-rose-500\/20{background-color:rgb(244 63 94 / 0.2)}.bg-rose-500\/25{background-color:rgb(244 63 94 / 0.25)}.bg-slate-900\/95{background-color:rgb(15 23 42 / 0.95)}.bg-white\/10{background-color:rgb(255 255 255 / 0.1)}.bg-\[\#fff9f0\]{--tw-bg-opacity:1;background-color:rgb(255 249 240 / var(--tw-bg-opacity, 1))}.bg-amber-300\/15{background-color:rgb(252 211 77 / 0.15)}.bg-black\/60{background-color:rgb(0 0 0 / 0.6)}.bg-rose-400\/20{background-color:rgb(251 113 133 / 0.2)}.bg-stone-100{--tw-bg-opacity:1;background-color:rgb(245 245 244 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/5{background-color:rgb(255 255 255 / 0.05)}.bg-white\/15{background-color:rgb(255 255 255 / 0.15)}.bg-gradient-to-b{background-image:linear-gradient(to bottom, var(--tw-gradient-stops))}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.bg-gradient-to-tr{background-image:linear-gradient(to top right, var(--tw-gradient-stops))}.from-\[\#2a1938\]{--tw-gradient-from:#2a1938 var(--tw-gradient-from-position);--tw-gradient-to:rgb(42 25 56 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-\[\#3d1c22\]{--tw-gradient-from:#3d1c22 var(--tw-gradient-from-position);--tw-gradient-to:rgb(61 28 34 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-amber-100{--tw-gradient-from:#fef3c7 var(--tw-gradient-from-position);--tw-gradient-to:rgb(254 243 199 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-amber-200{--tw-gradient-from:#fde68a var(--tw-gradient-from-position);--tw-gradient-to:rgb(253 230 138 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-amber-200\/15{--tw-gradient-from:rgb(253 230 138 / 0.15) var(--tw-gradient-from-position);--tw-gradient-to:rgb(253 230 138 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-amber-300{--tw-gradient-from:#fcd34d var(--tw-gradient-from-position);--tw-gradient-to:rgb(252 211 77 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-amber-400{--tw-gradient-from:#fbbf24 var(--tw-gradient-from-position);--tw-gradient-to:rgb(251 191 36 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-amber-400\/40{--tw-gradient-from:rgb(251 191 36 / 0.4) var(--tw-gradient-from-position);--tw-gradient-to:rgb(251 191 36 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-rose-200{--tw-gradient-from:#fecdd3 var(--tw-gradient-from-position);--tw-gradient-to:rgb(254 205 211 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-rose-300{--tw-gradient-from:#fda4af var(--tw-gradient-from-position);--tw-gradient-to:rgb(253 164 175 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-rose-400{--tw-gradient-from:#fb7185 var(--tw-gradient-from-position);--tw-gradient-to:rgb(251 113 133 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-rose-500{--tw-gradient-from:#f43f5e var(--tw-gradient-from-position);--tw-gradient-to:rgb(244 63 94 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-stone-950{--tw-gradient-from:#0c0a09 var(--tw-gradient-from-position);--tw-gradient-to:rgb(12 10 9 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-white\/5{--tw-gradient-from:rgb(255 255 255 / 0.05) var(--tw-gradient-from-position);--tw-gradient-to:rgb(255 255 255 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-\[\#1d1229\]{--tw-gradient-to:rgb(29 18 41 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #1d1229 var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-\[\#2b1216\]{--tw-gradient-to:rgb(43 18 22 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #2b1216 var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-amber-100{--tw-gradient-to:rgb(254 243 199 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #fef3c7 var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-amber-200{--tw-gradient-to:rgb(253 230 138 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #fde68a var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-amber-300{--tw-gradient-to:rgb(252 211 77 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #fcd34d var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-fuchsia-400{--tw-gradient-to:rgb(232 121 249 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #e879f9 var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-pink-200{--tw-gradient-to:rgb(251 207 232 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #fbcfe8 var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-pink-300{--tw-gradient-to:rgb(249 168 212 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #f9a8d4 var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-pink-500{--tw-gradient-to:rgb(236 72 153 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #ec4899 var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-rose-200{--tw-gradient-to:rgb(254 205 211 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #fecdd3 var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-rose-300{--tw-gradient-to:rgb(253 164 175 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #fda4af var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-rose-400{--tw-gradient-to:rgb(251 113 133 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #fb7185 var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-rose-500\/15{--tw-gradient-to:rgb(244 63 94 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), rgb(244 63 94 / 0.15) var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-stone-800{--tw-gradient-to:rgb(41 37 36 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #292524 var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-\[\#150d20\]{--tw-gradient-to:#150d20 var(--tw-gradient-to-position)}.to-\[\#1f0c10\]{--tw-gradient-to:#1f0c10 var(--tw-gradient-to-position)}.to-amber-200{--tw-gradient-to:#fde68a var(--tw-gradient-to-position)}.to-amber-300{--tw-gradient-to:#fcd34d var(--tw-gradient-to-position)}.to-amber-300\/10{--tw-gradient-to:rgb(252 211 77 / 0.1) var(--tw-gradient-to-position)}.to-amber-400{--tw-gradient-to:#fbbf24 var(--tw-gradient-to-position)}.to-amber-400\/40{--tw-gradient-to:rgb(251 191 36 / 0.4) var(--tw-gradient-to-position)}.to-amber-500{--tw-gradient-to:#f59e0b var(--tw-gradient-to-position)}.to-pink-500{--tw-gradient-to:#ec4899 var(--tw-gradient-to-position)}.to-rose-300{--tw-gradient-to:#fda4af var(--tw-gradient-to-position)}.to-rose-400{--tw-gradient-to:#fb7185 var(--tw-gradient-to-position)}.to-stone-900{--tw-gradient-to:#1c1917 var(--tw-gradient-to-position)}.to-transparent{--tw-gradient-to:transparent var(--tw-gradient-to-position)}.bg-clip-text{-webkit-background-clip:text;background-clip:text}.object-cover{object-fit:cover}.p-4{padding:1rem}.p-6{padding:1.5rem}.p-7{padding:1.75rem}.p-8{padding:2rem}.p-3\.5{padding:0.875rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.px-7{padding-left:1.75rem;padding-right:1.75rem}.px-8{padding-left:2rem;padding-right:2rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-10{padding-top:2.5rem;padding-bottom:2.5rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-8{padding-top:2rem;padding-bottom:2rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.pb-28{padding-bottom:7rem}.pb-3{padding-bottom:0.75rem}.pb-4{padding-bottom:1rem}.pb-6{padding-bottom:1.5rem}.pt-12{padding-top:3rem}.pt-2{padding-top:0.5rem}.pt-4{padding-top:1rem}.pb-2{padding-bottom:0.5rem}.pb-5{padding-bottom:1.25rem}.pt-1{padding-top:0.25rem}.pt-3{padding-top:0.75rem}.pt-5{padding-top:1.25rem}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-5xl{font-size:3rem;line-height:1}.text-\[11px\]{font-size:11px}.text-\[9px\]{font-size:9px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.text-\[10px\]{font-size:10px}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-normal{font-weight:400}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.italic{font-style:italic}.leading-\[2\.05\]{line-height:2.05}.leading-relaxed{line-height:1.625}.leading-\[1\.95\]{line-height:1.95}.leading-tight{line-height:1.25}.tracking-\[0\.25em\]{letter-spacing:0.25em}.tracking-wide{letter-spacing:0.025em}.tracking-widest{letter-spacing:0.1em}.tracking-wider{letter-spacing:0.05em}.text-\[\#2c1d11\]{--tw-text-opacity:1;color:rgb(44 29 17 / var(--tw-text-opacity, 1))}.text-\[\#2d1b12\]{--tw-text-opacity:1;color:rgb(45 27 18 / var(--tw-text-opacity, 1))}.text-\[\#5c3d2e\]{--tw-text-opacity:1;color:rgb(92 61 46 / var(--tw-text-opacity, 1))}.text-\[\#8f1d2c\]{--tw-text-opacity:1;color:rgb(143 29 44 / var(--tw-text-opacity, 1))}.text-amber-100{--tw-text-opacity:1;color:rgb(254 243 199 / var(--tw-text-opacity, 1))}.text-amber-100\/75{color:rgb(254 243 199 / 0.75)}.text-amber-100\/85{color:rgb(254 243 199 / 0.85)}.text-amber-200{--tw-text-opacity:1;color:rgb(253 230 138 / var(--tw-text-opacity, 1))}.text-amber-200\/75{color:rgb(253 230 138 / 0.75)}.text-amber-200\/80{color:rgb(253 230 138 / 0.8)}.text-amber-200\/85{color:rgb(253 230 138 / 0.85)}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77 / var(--tw-text-opacity, 1))}.text-amber-300\/70{color:rgb(252 211 77 / 0.7)}.text-amber-300\/75{color:rgb(252 211 77 / 0.75)}.text-amber-50\/90{color:rgb(255 251 235 / 0.9)}.text-amber-900{--tw-text-opacity:1;color:rgb(120 53 15 / var(--tw-text-opacity, 1))}.text-amber-900\/70{color:rgb(120 53 15 / 0.7)}.text-amber-900\/80{color:rgb(120 53 15 / 0.8)}.text-amber-950{--tw-text-opacity:1;color:rgb(69 26 3 / var(--tw-text-opacity, 1))}.text-purple-200{--tw-text-opacity:1;color:rgb(233 213 255 / var(--tw-text-opacity, 1))}.text-purple-200\/80{color:rgb(233 213 255 / 0.8)}.text-rose-100{--tw-text-opacity:1;color:rgb(255 228 230 / var(--tw-text-opacity, 1))}.text-rose-200{--tw-text-opacity:1;color:rgb(254 205 211 / var(--tw-text-opacity, 1))}.text-rose-200\/70{color:rgb(254 205 211 / 0.7)}.text-rose-300{--tw-text-opacity:1;color:rgb(253 164 175 / var(--tw-text-opacity, 1))}.text-rose-50{--tw-text-opacity:1;color:rgb(255 241 242 / var(--tw-text-opacity, 1))}.text-rose-50\/95{color:rgb(255 241 242 / 0.95)}.text-rose-800{--tw-text-opacity:1;color:rgb(159 18 57 / var(--tw-text-opacity, 1))}.text-rose-900{--tw-text-opacity:1;color:rgb(136 19 55 / var(--tw-text-opacity, 1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.text-slate-300\/80{color:rgb(203 213 225 / 0.8)}.text-slate-950{--tw-text-opacity:1;color:rgb(2 6 23 / var(--tw-text-opacity, 1))}.text-stone-950{--tw-text-opacity:1;color:rgb(12 10 9 / var(--tw-text-opacity, 1))}.text-transparent{color:transparent}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-white\/60{color:rgb(255 255 255 / 0.6)}.text-\[\#3a261d\]{--tw-text-opacity:1;color:rgb(58 38 29 / var(--tw-text-opacity, 1))}.text-amber-800\/75{color:rgb(146 64 14 / 0.75)}.text-amber-900\/60{color:rgb(120 53 15 / 0.6)}.text-rose-700{--tw-text-opacity:1;color:rgb(190 18 60 / var(--tw-text-opacity, 1))}.text-white\/50{color:rgb(255 255 255 / 0.5)}.opacity-0{opacity:0}.opacity-30{opacity:0.3}.opacity-70{opacity:0.7}.opacity-75{opacity:0.75}.opacity-80{opacity:0.8}.opacity-85{opacity:0.85}.opacity-100{opacity:1}.shadow{--tw-shadow:0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[0_0_30px_rgba\(244\2c 114\2c 182\2c 0\.45\)\]{--tw-shadow:0 0 30px rgba(244,114,182,0.45);--tw-shadow-colored:0 0 30px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[0_0_30px_rgba\(255\2c 107\2c 139\2c 0\.55\)\]{--tw-shadow:0 0 30px rgba(255,107,139,0.55);--tw-shadow-colored:0 0 30px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[0_0_30px_rgba\(255\2c 107\2c 139\2c 0\.6\)\]{--tw-shadow:0 0 30px rgba(255,107,139,0.6);--tw-shadow-colored:0 0 30px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[0_0_50px_rgba\(243\2c 198\2c 119\2c 0\.14\)\]{--tw-shadow:0 0 50px rgba(243,198,119,0.14);--tw-shadow-colored:0 0 50px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[0_12px_40px_rgba\(0\2c 0\2c 0\2c 0\.65\)\]{--tw-shadow:0 12px 40px rgba(0,0,0,0.65);--tw-shadow-colored:0 12px 40px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[0_20px_50px_rgba\(243\2c 198\2c 119\2c 0\.3\)\]{--tw-shadow:0 20px 50px rgba(243,198,119,0.3);--tw-shadow-colored:0 20px 50px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[0_20px_60px_rgba\(0\2c 0\2c 0\2c 0\.65\)\]{--tw-shadow:0 20px 60px rgba(0,0,0,0.65);--tw-shadow-colored:0 20px 60px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[0_25px_70px_rgba\(0\2c 0\2c 0\2c 0\.75\)\]{--tw-shadow:0 25px 70px rgba(0,0,0,0.75);--tw-shadow-colored:0 25px 70px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[0_25px_80px_rgba\(0\2c 0\2c 0\2c 0\.85\)\]{--tw-shadow:0 25px 80px rgba(0,0,0,0.85);--tw-shadow-colored:0 25px 80px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-inner{--tw-shadow:inset 0 2px 4px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:inset 0 2px 4px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.drop-shadow{--tw-drop-shadow:drop-shadow(0 1px 2px rgb(0 0 0 / 0.1)) drop-shadow(0 1px 1px rgb(0 0 0 / 0.06));filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-xl{--tw-backdrop-blur:blur(24px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-lg{--tw-backdrop-blur:blur(16px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.duration-500{transition-duration:500ms}.selection\:bg-rose-400 *::selection{--tw-bg-opacity:1;background-color:rgb(251 113 133 / var(--tw-bg-opacity, 1))}.selection\:text-white *::selection{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.selection\:bg-rose-400::selection{--tw-bg-opacity:1;background-color:rgb(251 113 133 / var(--tw-bg-opacity, 1))}.selection\:text-white::selection{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.file\:mr-3::file-selector-button{margin-right:0.75rem}.file\:rounded-full::file-selector-button{border-radius:9999px}.file\:border-0::file-selector-button{border-width:0px}.file\:bg-amber-300::file-selector-button{--tw-bg-opacity:1;background-color:rgb(252 211 77 / var(--tw-bg-opacity, 1))}.file\:px-4::file-selector-button{padding-left:1rem;padding-right:1rem}.file\:py-2::file-selector-button{padding-top:0.5rem;padding-bottom:0.5rem}.file\:font-semibold::file-selector-button{font-weight:600}.file\:text-slate-950::file-selector-button{--tw-text-opacity:1;color:rgb(2 6 23 / var(--tw-text-opacity, 1))}.hover\:scale-105:hover{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:border-rose-300\/50:hover{border-color:rgb(253 164 175 / 0.5)}.hover\:bg-\[\#44291b\]:hover{--tw-bg-opacity:1;background-color:rgb(68 41 27 / var(--tw-bg-opacity, 1))}.hover\:bg-amber-200:hover{--tw-bg-opacity:1;background-color:rgb(253 230 138 / var(--tw-bg-opacity, 1))}.hover\:bg-amber-900\/20:hover{background-color:rgb(120 53 15 / 0.2)}.hover\:bg-rose-500\/40:hover{background-color:rgb(244 63 94 / 0.4)}.hover\:bg-white\/15:hover{background-color:rgb(255 255 255 / 0.15)}.hover\:bg-white\/20:hover{background-color:rgb(255 255 255 / 0.2)}.hover\:bg-amber-300\/30:hover{background-color:rgb(252 211 77 / 0.3)}.hover\:bg-black\/85:hover{background-color:rgb(0 0 0 / 0.85)}.hover\:bg-white\/25:hover{background-color:rgb(255 255 255 / 0.25)}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}.hover\:opacity-100:hover{opacity:1}.hover\:file\:bg-amber-200::file-selector-button:hover{--tw-bg-opacity:1;background-color:rgb(253 230 138 / var(--tw-bg-opacity, 1))}.focus\:border-amber-300:focus{--tw-border-opacity:1;border-color:rgb(252 211 77 / var(--tw-border-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.active\:scale-95:active{--tw-scale-x:.95;--tw-scale-y:.95;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:scale-125{--tw-scale-x:1.25;--tw-scale-y:1.25;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@media (min-width: 640px){.sm\:left-auto{left:auto}.sm\:inline{display:inline}.sm\:h-28{height:7rem}.sm\:h-\[400px\]{height:400px}.sm\:w-28{width:7rem}.sm\:w-80{width:20rem}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:gap-2{gap:0.5rem}.sm\:gap-7{gap:1.75rem}.sm\:p-10{padding:2.5rem}.sm\:p-12{padding:3rem}.sm\:p-6{padding:1.5rem}.sm\:p-9{padding:2.25rem}.sm\:p-7{padding:1.75rem}.sm\:px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem}.sm\:text-5xl{font-size:3rem;line-height:1}.sm\:text-7xl{font-size:4.5rem;line-height:1}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-\[17px\]{font-size:17px}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}}@media (min-width: 768px){.md\:inline{display:inline}}@media (min-width: 1024px){.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}}</style><style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.inset-x-0{left:0px;right:0px}.bottom-2{bottom:0.5rem}.bottom-3{bottom:0.75rem}.bottom-4{bottom:1rem}.left-1\/2{left:50%}.left-4{left:1rem}.right-2{right:0.5rem}.right-3{right:0.75rem}.right-4{right:1rem}.top-0{top:0px}.top-20{top:5rem}.top-3{top:0.75rem}.z-0{z-index:0}.z-10{z-index:10}.z-20{z-index:20}.z-30{z-index:30}.z-40{z-index:40}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.my-auto{margin-top:auto;margin-bottom:auto}.mb-1{margin-bottom:0.25rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-\[-10px\]{margin-bottom:-10px}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-4{margin-top:1rem}.mt-8{margin-top:2rem}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-10{height:2.5rem}.h-11{height:2.75rem}.h-14{height:3.5rem}.h-16{height:4rem}.h-2{height:0.5rem}.h-24{height:6rem}.h-28{height:7rem}.h-3{height:0.75rem}.h-3\.5{height:0.875rem}.h-64{height:16rem}.h-7{height:1.75rem}.h-8{height:2rem}.h-9{height:2.25rem}.h-\[340px\]{height:340px}.h-\[390px\]{height:390px}.h-full{height:100%}.max-h-\[88vh\]{max-height:88vh}.max-h-\[90vh\]{max-height:90vh}.min-h-\[180px\]{min-height:180px}.min-h-\[calc\(100vh-70px\)\]{min-height:calc(100vh - 70px)}.min-h-screen{min-height:100vh}.w-10{width:2.5rem}.w-11{width:2.75rem}.w-2{width:0.5rem}.w-24{width:6rem}.w-3{width:0.75rem}.w-3\.5{width:0.875rem}.w-4{width:1rem}.w-48{width:12rem}.w-5{width:1.25rem}.w-64{width:16rem}.w-72{width:18rem}.w-8{width:2rem}.w-9{width:2.25rem}.w-full{width:100%}.min-w-0{min-width:0px}.max-w-2xl{max-width:42rem}.max-w-3xl{max-width:48rem}.max-w-4xl{max-width:56rem}.max-w-6xl{max-width:72rem}.max-w-lg{max-width:32rem}.max-w-sm{max-width:24rem}.max-w-xl{max-width:36rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.-translate-y-2{--tw-translate-y:-0.5rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.-translate-y-3{--tw-translate-y:-0.75rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.translate-y-0{--tw-translate-y:0px;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.-rotate-90{--tw-rotate:-90deg;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.transform{transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes bounce{0%, 100%{transform:translateY(-25%);animation-timing-function:cubic-bezier(0.8,0,1,1)}50%{transform:none;animation-timing-function:cubic-bezier(0,0,0.2,1)}}.animate-bounce{animation:bounce 1s infinite}@keyframes ping{75%, 100%{transform:scale(2);opacity:0}}.animate-ping{animation:ping 1s cubic-bezier(0, 0, 0.2, 1) infinite}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite}.cursor-pointer{cursor:pointer}.touch-none{touch-action:none}.select-none{-webkit-user-select:none;user-select:none}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-end{align-items:flex-end}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-0\.5{gap:0.125rem}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.gap-6{gap:1.5rem}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.space-y-8 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(2rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(2rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.whitespace-nowrap{white-space:nowrap}.whitespace-pre-line{white-space:pre-line}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded-xl{border-radius:0.75rem}.rounded-b-3xl{border-bottom-right-radius:1.5rem;border-bottom-left-radius:1.5rem}.rounded-t-2xl{border-top-left-radius:1rem;border-top-right-radius:1rem}.rounded-t-3xl{border-top-left-radius:1.5rem;border-top-right-radius:1.5rem}.rounded-t-md{border-top-left-radius:0.375rem;border-top-right-radius:0.375rem}.border{border-width:1px}.border-2{border-width:2px}.border-4{border-width:4px}.border-b{border-bottom-width:1px}.border-b-4{border-bottom-width:4px}.border-t{border-top-width:1px}.border-t-4{border-top-width:4px}.border-amber-200\/15{border-color:rgb(253 230 138 / 0.15)}.border-amber-300\/25{border-color:rgb(252 211 77 / 0.25)}.border-amber-300\/30{border-color:rgb(252 211 77 / 0.3)}.border-amber-300\/35{border-color:rgb(252 211 77 / 0.35)}.border-amber-300\/40{border-color:rgb(252 211 77 / 0.4)}.border-amber-300\/50{border-color:rgb(252 211 77 / 0.5)}.border-amber-900\/10{border-color:rgb(120 53 15 / 0.1)}.border-amber-900\/15{border-color:rgb(120 53 15 / 0.15)}.border-amber-900\/20{border-color:rgb(120 53 15 / 0.2)}.border-black{--tw-border-opacity:1;border-color:rgb(0 0 0 / var(--tw-border-opacity, 1))}.border-purple-200\/20{border-color:rgb(233 213 255 / 0.2)}.border-purple-300\/30{border-color:rgb(216 180 254 / 0.3)}.border-rose-300\/30{border-color:rgb(253 164 175 / 0.3)}.border-rose-300\/35{border-color:rgb(253 164 175 / 0.35)}.border-rose-300\/60{border-color:rgb(253 164 175 / 0.6)}.border-rose-400{--tw-border-opacity:1;border-color:rgb(251 113 133 / var(--tw-border-opacity, 1))}.border-rose-400\/30{border-color:rgb(251 113 133 / 0.3)}.border-rose-400\/50{border-color:rgb(251 113 133 / 0.5)}.border-rose-950\/60{border-color:rgb(76 5 25 / 0.6)}.border-white\/10{border-color:rgb(255 255 255 / 0.1)}.border-white\/15{border-color:rgb(255 255 255 / 0.15)}.border-white\/20{border-color:rgb(255 255 255 / 0.2)}.border-white\/40{border-color:rgb(255 255 255 / 0.4)}.bg-\[\#07050f\]\/85{background-color:rgb(7 5 15 / 0.85)}.bg-\[\#130e1f\]\/90{background-color:rgb(19 14 31 / 0.9)}.bg-\[\#181226\]{--tw-bg-opacity:1;background-color:rgb(24 18 38 / var(--tw-bg-opacity, 1))}.bg-\[\#2d1b12\]{--tw-bg-opacity:1;background-color:rgb(45 27 18 / var(--tw-bg-opacity, 1))}.bg-\[\#fdf6e9\]{--tw-bg-opacity:1;background-color:rgb(253 246 233 / var(--tw-bg-opacity, 1))}.bg-\[\#fff9f0\]{--tw-bg-opacity:1;background-color:rgb(255 249 240 / var(--tw-bg-opacity, 1))}.bg-amber-300{--tw-bg-opacity:1;background-color:rgb(252 211 77 / var(--tw-bg-opacity, 1))}.bg-amber-300\/10{background-color:rgb(252 211 77 / 0.1)}.bg-amber-300\/15{background-color:rgb(252 211 77 / 0.15)}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36 / var(--tw-bg-opacity, 1))}.bg-amber-400\/15{background-color:rgb(251 191 36 / 0.15)}.bg-amber-900\/10{background-color:rgb(120 53 15 / 0.1)}.bg-black\/25{background-color:rgb(0 0 0 / 0.25)}.bg-black\/30{background-color:rgb(0 0 0 / 0.3)}.bg-black\/40{background-color:rgb(0 0 0 / 0.4)}.bg-black\/60{background-color:rgb(0 0 0 / 0.6)}.bg-black\/65{background-color:rgb(0 0 0 / 0.65)}.bg-black\/75{background-color:rgb(0 0 0 / 0.75)}.bg-purple-400\/15{background-color:rgb(192 132 252 / 0.15)}.bg-rose-400{--tw-bg-opacity:1;background-color:rgb(251 113 133 / var(--tw-bg-opacity, 1))}.bg-rose-400\/20{background-color:rgb(251 113 133 / 0.2)}.bg-rose-500\/15{background-color:rgb(244 63 94 / 0.15)}.bg-rose-500\/20{background-color:rgb(244 63 94 / 0.2)}.bg-rose-500\/25{background-color:rgb(244 63 94 / 0.25)}.bg-slate-900\/95{background-color:rgb(15 23 42 / 0.95)}.bg-stone-100{--tw-bg-opacity:1;background-color:rgb(245 245 244 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/10{background-color:rgb(255 255 255 / 0.1)}.bg-white\/15{background-color:rgb(255 255 255 / 0.15)}.bg-gradient-to-b{background-image:linear-gradient(to bottom, var(--tw-gradient-stops))}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.bg-gradient-to-tr{background-image:linear-gradient(to top right, var(--tw-gradient-stops))}.from-\[\#2a1938\]{--tw-gradient-from:#2a1938 var(--tw-gradient-from-position);--tw-gradient-to:rgb(42 25 56 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-\[\#3d1c22\]{--tw-gradient-from:#3d1c22 var(--tw-gradient-from-position);--tw-gradient-to:rgb(61 28 34 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-amber-100{--tw-gradient-from:#fef3c7 var(--tw-gradient-from-position);--tw-gradient-to:rgb(254 243 199 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-amber-200{--tw-gradient-from:#fde68a var(--tw-gradient-from-position);--tw-gradient-to:rgb(253 230 138 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-amber-200\/15{--tw-gradient-from:rgb(253 230 138 / 0.15) var(--tw-gradient-from-position);--tw-gradient-to:rgb(253 230 138 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-amber-300{--tw-gradient-from:#fcd34d var(--tw-gradient-from-position);--tw-gradient-to:rgb(252 211 77 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-amber-400{--tw-gradient-from:#fbbf24 var(--tw-gradient-from-position);--tw-gradient-to:rgb(251 191 36 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-amber-400\/40{--tw-gradient-from:rgb(251 191 36 / 0.4) var(--tw-gradient-from-position);--tw-gradient-to:rgb(251 191 36 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-rose-200{--tw-gradient-from:#fecdd3 var(--tw-gradient-from-position);--tw-gradient-to:rgb(254 205 211 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-rose-300{--tw-gradient-from:#fda4af var(--tw-gradient-from-position);--tw-gradient-to:rgb(253 164 175 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-rose-400{--tw-gradient-from:#fb7185 var(--tw-gradient-from-position);--tw-gradient-to:rgb(251 113 133 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-rose-500{--tw-gradient-from:#f43f5e var(--tw-gradient-from-position);--tw-gradient-to:rgb(244 63 94 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-stone-950{--tw-gradient-from:#0c0a09 var(--tw-gradient-from-position);--tw-gradient-to:rgb(12 10 9 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-white\/5{--tw-gradient-from:rgb(255 255 255 / 0.05) var(--tw-gradient-from-position);--tw-gradient-to:rgb(255 255 255 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-\[\#1d1229\]{--tw-gradient-to:rgb(29 18 41 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #1d1229 var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-\[\#2b1216\]{--tw-gradient-to:rgb(43 18 22 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #2b1216 var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-amber-100{--tw-gradient-to:rgb(254 243 199 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #fef3c7 var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-amber-200{--tw-gradient-to:rgb(253 230 138 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #fde68a var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-amber-300{--tw-gradient-to:rgb(252 211 77 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #fcd34d var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-fuchsia-400{--tw-gradient-to:rgb(232 121 249 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #e879f9 var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-pink-200{--tw-gradient-to:rgb(251 207 232 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #fbcfe8 var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-pink-300{--tw-gradient-to:rgb(249 168 212 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #f9a8d4 var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-pink-500{--tw-gradient-to:rgb(236 72 153 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #ec4899 var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-rose-200{--tw-gradient-to:rgb(254 205 211 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #fecdd3 var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-rose-300{--tw-gradient-to:rgb(253 164 175 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #fda4af var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-rose-400{--tw-gradient-to:rgb(251 113 133 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #fb7185 var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-rose-500\/15{--tw-gradient-to:rgb(244 63 94 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), rgb(244 63 94 / 0.15) var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-stone-800{--tw-gradient-to:rgb(41 37 36 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #292524 var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-\[\#150d20\]{--tw-gradient-to:#150d20 var(--tw-gradient-to-position)}.to-\[\#1f0c10\]{--tw-gradient-to:#1f0c10 var(--tw-gradient-to-position)}.to-amber-200{--tw-gradient-to:#fde68a var(--tw-gradient-to-position)}.to-amber-300{--tw-gradient-to:#fcd34d var(--tw-gradient-to-position)}.to-amber-300\/10{--tw-gradient-to:rgb(252 211 77 / 0.1) var(--tw-gradient-to-position)}.to-amber-400{--tw-gradient-to:#fbbf24 var(--tw-gradient-to-position)}.to-amber-400\/40{--tw-gradient-to:rgb(251 191 36 / 0.4) var(--tw-gradient-to-position)}.to-amber-500{--tw-gradient-to:#f59e0b var(--tw-gradient-to-position)}.to-pink-500{--tw-gradient-to:#ec4899 var(--tw-gradient-to-position)}.to-rose-300{--tw-gradient-to:#fda4af var(--tw-gradient-to-position)}.to-rose-400{--tw-gradient-to:#fb7185 var(--tw-gradient-to-position)}.to-stone-900{--tw-gradient-to:#1c1917 var(--tw-gradient-to-position)}.to-transparent{--tw-gradient-to:transparent var(--tw-gradient-to-position)}.bg-clip-text{-webkit-background-clip:text;background-clip:text}.object-cover{object-fit:cover}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.p-7{padding:1.75rem}.p-8{padding:2rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.px-7{padding-left:1.75rem;padding-right:1.75rem}.px-8{padding-left:2rem;padding-right:2rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-10{padding-top:2.5rem;padding-bottom:2.5rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pb-2{padding-bottom:0.5rem}.pb-28{padding-bottom:7rem}.pb-3{padding-bottom:0.75rem}.pb-4{padding-bottom:1rem}.pb-5{padding-bottom:1.25rem}.pb-6{padding-bottom:1.5rem}.pt-1{padding-top:0.25rem}.pt-12{padding-top:3rem}.pt-2{padding-top:0.5rem}.pt-3{padding-top:0.75rem}.pt-4{padding-top:1rem}.pt-5{padding-top:1.25rem}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-5xl{font-size:3rem;line-height:1}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-\[9px\]{font-size:9px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-normal{font-weight:400}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.italic{font-style:italic}.leading-\[1\.95\]{line-height:1.95}.leading-\[2\.05\]{line-height:2.05}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.tracking-\[0\.25em\]{letter-spacing:0.25em}.tracking-wide{letter-spacing:0.025em}.tracking-wider{letter-spacing:0.05em}.tracking-widest{letter-spacing:0.1em}.text-\[\#2c1d11\]{--tw-text-opacity:1;color:rgb(44 29 17 / var(--tw-text-opacity, 1))}.text-\[\#2d1b12\]{--tw-text-opacity:1;color:rgb(45 27 18 / var(--tw-text-opacity, 1))}.text-\[\#3a261d\]{--tw-text-opacity:1;color:rgb(58 38 29 / var(--tw-text-opacity, 1))}.text-\[\#5c3d2e\]{--tw-text-opacity:1;color:rgb(92 61 46 / var(--tw-text-opacity, 1))}.text-\[\#8f1d2c\]{--tw-text-opacity:1;color:rgb(143 29 44 / var(--tw-text-opacity, 1))}.text-amber-100{--tw-text-opacity:1;color:rgb(254 243 199 / var(--tw-text-opacity, 1))}.text-amber-100\/75{color:rgb(254 243 199 / 0.75)}.text-amber-100\/85{color:rgb(254 243 199 / 0.85)}.text-amber-200{--tw-text-opacity:1;color:rgb(253 230 138 / var(--tw-text-opacity, 1))}.text-amber-200\/75{color:rgb(253 230 138 / 0.75)}.text-amber-200\/80{color:rgb(253 230 138 / 0.8)}.text-amber-200\/85{color:rgb(253 230 138 / 0.85)}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77 / var(--tw-text-opacity, 1))}.text-amber-300\/70{color:rgb(252 211 77 / 0.7)}.text-amber-300\/75{color:rgb(252 211 77 / 0.75)}.text-amber-50\/90{color:rgb(255 251 235 / 0.9)}.text-amber-800\/75{color:rgb(146 64 14 / 0.75)}.text-amber-900{--tw-text-opacity:1;color:rgb(120 53 15 / var(--tw-text-opacity, 1))}.text-amber-900\/60{color:rgb(120 53 15 / 0.6)}.text-amber-900\/70{color:rgb(120 53 15 / 0.7)}.text-amber-900\/80{color:rgb(120 53 15 / 0.8)}.text-amber-950{--tw-text-opacity:1;color:rgb(69 26 3 / var(--tw-text-opacity, 1))}.text-purple-200{--tw-text-opacity:1;color:rgb(233 213 255 / var(--tw-text-opacity, 1))}.text-purple-200\/80{color:rgb(233 213 255 / 0.8)}.text-rose-100{--tw-text-opacity:1;color:rgb(255 228 230 / var(--tw-text-opacity, 1))}.text-rose-200{--tw-text-opacity:1;color:rgb(254 205 211 / var(--tw-text-opacity, 1))}.text-rose-200\/70{color:rgb(254 205 211 / 0.7)}.text-rose-300{--tw-text-opacity:1;color:rgb(253 164 175 / var(--tw-text-opacity, 1))}.text-rose-50{--tw-text-opacity:1;color:rgb(255 241 242 / var(--tw-text-opacity, 1))}.text-rose-50\/95{color:rgb(255 241 242 / 0.95)}.text-rose-700{--tw-text-opacity:1;color:rgb(190 18 60 / var(--tw-text-opacity, 1))}.text-rose-800{--tw-text-opacity:1;color:rgb(159 18 57 / var(--tw-text-opacity, 1))}.text-rose-900{--tw-text-opacity:1;color:rgb(136 19 55 / var(--tw-text-opacity, 1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.text-slate-300\/80{color:rgb(203 213 225 / 0.8)}.text-slate-950{--tw-text-opacity:1;color:rgb(2 6 23 / var(--tw-text-opacity, 1))}.text-stone-950{--tw-text-opacity:1;color:rgb(12 10 9 / var(--tw-text-opacity, 1))}.text-transparent{color:transparent}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.opacity-0{opacity:0}.opacity-30{opacity:0.3}.opacity-70{opacity:0.7}.opacity-75{opacity:0.75}.opacity-80{opacity:0.8}.opacity-85{opacity:0.85}.opacity-100{opacity:1}.shadow{--tw-shadow:0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[0_0_30px_rgba\(244\2c 114\2c 182\2c 0\.45\)\]{--tw-shadow:0 0 30px rgba(244,114,182,0.45);--tw-shadow-colored:0 0 30px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[0_0_30px_rgba\(255\2c 107\2c 139\2c 0\.55\)\]{--tw-shadow:0 0 30px rgba(255,107,139,0.55);--tw-shadow-colored:0 0 30px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[0_0_30px_rgba\(255\2c 107\2c 139\2c 0\.6\)\]{--tw-shadow:0 0 30px rgba(255,107,139,0.6);--tw-shadow-colored:0 0 30px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[0_0_50px_rgba\(243\2c 198\2c 119\2c 0\.14\)\]{--tw-shadow:0 0 50px rgba(243,198,119,0.14);--tw-shadow-colored:0 0 50px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[0_12px_40px_rgba\(0\2c 0\2c 0\2c 0\.65\)\]{--tw-shadow:0 12px 40px rgba(0,0,0,0.65);--tw-shadow-colored:0 12px 40px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[0_20px_50px_rgba\(243\2c 198\2c 119\2c 0\.3\)\]{--tw-shadow:0 20px 50px rgba(243,198,119,0.3);--tw-shadow-colored:0 20px 50px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[0_20px_60px_rgba\(0\2c 0\2c 0\2c 0\.65\)\]{--tw-shadow:0 20px 60px rgba(0,0,0,0.65);--tw-shadow-colored:0 20px 60px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[0_25px_70px_rgba\(0\2c 0\2c 0\2c 0\.75\)\]{--tw-shadow:0 25px 70px rgba(0,0,0,0.75);--tw-shadow-colored:0 25px 70px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[0_25px_80px_rgba\(0\2c 0\2c 0\2c 0\.85\)\]{--tw-shadow:0 25px 80px rgba(0,0,0,0.85);--tw-shadow-colored:0 25px 80px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-inner{--tw-shadow:inset 0 2px 4px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:inset 0 2px 4px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.drop-shadow{--tw-drop-shadow:drop-shadow(0 1px 2px rgb(0 0 0 / 0.1)) drop-shadow(0 1px 1px rgb(0 0 0 / 0.06));filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-lg{--tw-backdrop-blur:blur(16px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-xl{--tw-backdrop-blur:blur(24px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.duration-500{transition-duration:500ms}.selection\:bg-rose-400 *::selection{--tw-bg-opacity:1;background-color:rgb(251 113 133 / var(--tw-bg-opacity, 1))}.selection\:text-white *::selection{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.selection\:bg-rose-400::selection{--tw-bg-opacity:1;background-color:rgb(251 113 133 / var(--tw-bg-opacity, 1))}.selection\:text-white::selection{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.file\:mr-3::file-selector-button{margin-right:0.75rem}.file\:rounded-full::file-selector-button{border-radius:9999px}.file\:border-0::file-selector-button{border-width:0px}.file\:bg-amber-300::file-selector-button{--tw-bg-opacity:1;background-color:rgb(252 211 77 / var(--tw-bg-opacity, 1))}.file\:px-4::file-selector-button{padding-left:1rem;padding-right:1rem}.file\:py-2::file-selector-button{padding-top:0.5rem;padding-bottom:0.5rem}.file\:font-semibold::file-selector-button{font-weight:600}.file\:text-slate-950::file-selector-button{--tw-text-opacity:1;color:rgb(2 6 23 / var(--tw-text-opacity, 1))}.hover\:scale-105:hover{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:border-rose-300\/50:hover{border-color:rgb(253 164 175 / 0.5)}.hover\:bg-\[\#44291b\]:hover{--tw-bg-opacity:1;background-color:rgb(68 41 27 / var(--tw-bg-opacity, 1))}.hover\:bg-amber-200:hover{--tw-bg-opacity:1;background-color:rgb(253 230 138 / var(--tw-bg-opacity, 1))}.hover\:bg-amber-300\/30:hover{background-color:rgb(252 211 77 / 0.3)}.hover\:bg-amber-900\/20:hover{background-color:rgb(120 53 15 / 0.2)}.hover\:bg-black\/85:hover{background-color:rgb(0 0 0 / 0.85)}.hover\:bg-rose-500\/40:hover{background-color:rgb(244 63 94 / 0.4)}.hover\:bg-white\/15:hover{background-color:rgb(255 255 255 / 0.15)}.hover\:bg-white\/20:hover{background-color:rgb(255 255 255 / 0.2)}.hover\:bg-white\/25:hover{background-color:rgb(255 255 255 / 0.25)}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}.hover\:opacity-100:hover{opacity:1}.hover\:file\:bg-amber-200::file-selector-button:hover{--tw-bg-opacity:1;background-color:rgb(253 230 138 / var(--tw-bg-opacity, 1))}.focus\:border-amber-300:focus{--tw-border-opacity:1;border-color:rgb(252 211 77 / var(--tw-border-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.active\:scale-95:active{--tw-scale-x:.95;--tw-scale-y:.95;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:scale-125{--tw-scale-x:1.25;--tw-scale-y:1.25;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@media (min-width: 640px){.sm\:left-auto{left:auto}.sm\:inline{display:inline}.sm\:h-28{height:7rem}.sm\:h-\[400px\]{height:400px}.sm\:w-28{width:7rem}.sm\:w-80{width:20rem}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:gap-2{gap:0.5rem}.sm\:gap-7{gap:1.75rem}.sm\:p-10{padding:2.5rem}.sm\:p-12{padding:3rem}.sm\:p-6{padding:1.5rem}.sm\:p-7{padding:1.75rem}.sm\:p-9{padding:2.25rem}.sm\:px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem}.sm\:text-5xl{font-size:3rem;line-height:1}.sm\:text-7xl{font-size:4.5rem;line-height:1}.sm\:text-\[17px\]{font-size:17px}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}}@media (min-width: 768px){.md\:inline{display:inline}}@media (min-width: 1024px){.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}}</style></head>
+<body class="theme-stage-1 min-h-screen relative selection:bg-rose-400 selection:text-white">
+
+  <!-- Embedded Audio Player for "Qubool Hai" -->
+  <audio id="qubool-audio-player" src="blob:null/c7d76d98-2994-417c-a3d1-d462a2ecee73" preload="auto" loop=""></audio>
+
+  <!-- Floating Petals Layer (Active in Poetry & Finale) -->
+  <div id="petals-container" class="fixed inset-0 pointer-events-none overflow-hidden z-0"></div>
+
+  <!-- Top Navigation & Progress Trail -->
+  <header class="sticky top-0 z-40 backdrop-blur-md bg-black/30 border-b border-white/10 px-3 sm:px-6 py-3">
+    <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <!-- Brand / Title -->
+      <div class="flex items-center gap-2">
+        <span class="text-amber-300 text-lg">✦</span>
+        <span class="font-serif-editorial text-sm sm:text-base tracking-wide font-semibold">
+          Stars &amp; Ink <span class="hidden sm:inline opacity-75 font-normal">| For <span class="her-name-display text-rose-300">Sakhee</span></span>
+        </span>
+      </div>
+
+      <!-- 5-Step Progress Trail -->
+      <nav aria-label="Journey Steps" class="flex items-center gap-1 sm:gap-2 overflow-x-auto py-1">
+        <button onclick="navigateToStage(1)" id="nav-step-1" class="step-pill px-2.5 sm:px-3.5 py-1.5 rounded-full text-xs font-semibold flex items-center gap-1.5 transition-all bg-amber-400 text-slate-950 shadow-md">
+          <span>✦</span><span>1. Stars</span>
+        </button>
+        <span class="opacity-30 text-xs">―</span>
+        <button onclick="navigateToStage(2)" id="nav-step-2" class="step-pill px-2.5 sm:px-3.5 py-1.5 rounded-full text-xs font-medium flex items-center gap-1.5 transition-all bg-white/15 text-amber-200 border border-amber-300/30 hover:bg-white/25 cursor-pointer">
+          <span class="lock-icon">✦</span><span>2. Memories</span>
+        </button>
+        <span class="opacity-30 text-xs">―</span>
+        <button onclick="navigateToStage(3)" id="nav-step-3" class="step-pill px-2.5 sm:px-3.5 py-1.5 rounded-full text-xs font-medium flex items-center gap-1.5 transition-all bg-white/15 text-amber-200 border border-amber-300/30 hover:bg-white/25 cursor-pointer">
+          <span class="lock-icon">✦</span><span>3. Letters</span>
+        </button>
+        <span class="opacity-30 text-xs">―</span>
+        <button onclick="navigateToStage(4)" id="nav-step-4" class="step-pill px-2.5 sm:px-3.5 py-1.5 rounded-full text-xs font-medium flex items-center gap-1.5 transition-all bg-white/15 text-amber-200 border border-amber-300/30 hover:bg-white/25 cursor-pointer">
+          <span class="lock-icon">✦</span><span>4. Poetry</span>
+        </button>
+        <span class="opacity-30 text-xs">―</span>
+        <button onclick="navigateToStage(5)" id="nav-step-5" class="step-pill px-2.5 sm:px-3.5 py-1.5 rounded-full text-xs font-medium flex items-center gap-1.5 transition-all bg-white/15 text-amber-200 border border-amber-300/30 hover:bg-white/25 cursor-pointer">
+          <span class="lock-icon">✦</span><span>5. Wish</span>
+        </button>
+      </nav>
+
+      <!-- Personalize Toggle Button -->
+      <button onclick="toggleCustomizeModal()" title="Customize Name, Photos, Letter &amp; Song" class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/10 hover:bg-white/20 border border-white/15 transition flex items-center gap-1.5">
+        <span>✨</span>
+        <span class="hidden md:inline">Customize</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Toast Notification Banner (Replaces alert()) -->
+  <div id="toast-banner" class="fixed top-20 left-1/2 -translate-x-1/2 z-50 pointer-events-none transition-all duration-300 transform opacity-0 -translate-y-3">
+    <div id="toast-content" class="px-5 py-2.5 rounded-full bg-slate-900/95 text-amber-200 border border-amber-300/40 shadow-2xl text-xs sm:text-sm font-medium backdrop-blur-md flex items-center gap-2">
+      <span>✨</span>
+      <span id="toast-text">✨ Personalized details saved!</span>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT CONTAINER -->
+  <main class="relative z-10 pb-28">
+
+    <!-- ========================================================= -->
+    <!-- STAGE 1: THE LOCKED CONSTELLATION                         -->
+    <!-- ========================================================= -->
+    <section id="stage-1" class="stage-section min-h-[calc(100vh-70px)] px-4 py-8 flex flex-col items-center justify-center active">
+      <div class="max-w-4xl w-full text-center space-y-4">
+        <div class="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-amber-300/10 border border-amber-300/30 text-amber-200 text-xs tracking-widest uppercase">
+          <span>Chapter I • Written in the Sky</span>
+        </div>
+
+        <h1 class="font-script text-5xl sm:text-7xl text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-rose-200 to-amber-200 drop-shadow">
+          A Journey Written in Stars &amp; Ink
+        </h1>
+
+        <p class="max-w-xl mx-auto text-sm sm:text-base text-slate-300 leading-relaxed">
+          Tonight, the universe conspires to celebrate <span class="her-name-display text-rose-300 font-semibold">Sakhee</span>.
+          Connect the <span class="text-amber-300 font-semibold">5 glowing stars</span> in order (<span class="text-amber-200">1 → 2 → 3 → 4 → 5</span>) to reveal the shape of my heart—and begin our song, <em>"Qubool Hai"</em>.
+        </p>
+
+        <!-- Interactive Constellation Canvas Box -->
+        <div class="relative mx-auto w-full max-w-2xl h-[340px] sm:h-[400px] rounded-3xl overflow-hidden border border-amber-300/25 bg-[#07050f]/85 shadow-[0_0_50px_rgba(243,198,119,0.14)]">
+          <canvas id="constellation-canvas" class="w-full h-full block cursor-pointer touch-none" width="672" height="400"></canvas>
+
+          <!-- Overlay Hint / Status -->
+          <div id="star-status-badge" class="absolute bottom-3 left-1/2 -translate-x-1/2 px-4 py-1.5 rounded-full bg-black/65 backdrop-blur-md border border-white/10 text-xs text-amber-200 flex items-center gap-2 whitespace-nowrap">
+            <span class="w-2 h-2 rounded-full bg-rose-400 animate-ping"></span>
+            <span id="star-progress-text">💖 Heart Constellation Complete! Music &amp; Memories Unlocked!</span>
+          </div>
+
+          <!-- Quick Unlock with Heart Button -->
+          <button onclick="quickUnlockWithHeart()" class="absolute top-3 right-3 px-3.5 py-1.5 rounded-full bg-rose-500/25 hover:bg-rose-500/40 text-xs text-rose-100 border border-rose-300/35 backdrop-blur-md transition flex items-center gap-1.5 shadow-lg">
+            <span>Unlock with Heart 💖</span>
+          </button>
+        </div>
+
+        <!-- Unlocked CTA Button -->
+        <div id="stage-1-unlocked-cta" class="pt-2 animate-bounce">
+          <button onclick="completeAndNext(1)" class="px-8 py-3.5 rounded-full bg-gradient-to-r from-rose-500 via-pink-500 to-amber-400 text-slate-950 font-semibold text-sm sm:text-base shadow-[0_0_30px_rgba(255,107,139,0.6)] hover:scale-105 transition transform flex items-center gap-2 mx-auto">
+            <span>The Stars Say "Qubool Hai" — Enter Memories</span>
+            <span>→</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- STAGE 2: MEMORY LANE (POLAROID TIME-CAPSULE GALLERY)      -->
+    <!-- ========================================================= -->
+    <section id="stage-2" class="stage-section min-h-[calc(100vh-70px)] px-4 py-10">
+      <div class="max-w-6xl mx-auto space-y-8">
+        <!-- Header -->
+        <div class="text-center space-y-3 max-w-2xl mx-auto">
+          <span class="inline-block px-4 py-1 rounded-full bg-amber-900/10 border border-amber-900/20 text-amber-900 text-xs uppercase tracking-widest font-semibold">
+            Chapter II • Memory Lane
+          </span>
+          <h2 class="font-serif-editorial text-3xl sm:text-5xl font-bold text-[#2d1b12]">
+            Our Polaroid Time-Capsule
+          </h2>
+          <p class="text-sm sm:text-base text-[#5c3d2e]">
+            From your cutest childhood days to the radiant woman who holds my heart today. <strong>Tap any Polaroid to flip it over</strong> and uncover the secret note written on the back.
+          </p>
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-rose-500/15 text-rose-900 text-xs font-medium">
+            <span>🔍 Secret Notes Discovered:</span>
+            <span id="flipped-counter" class="font-bold">0 / 4</span>
+          </div>
+        </div>
+
+        <!-- 4 Interactive 3D-Flipping Polaroids Grid -->
+        <div id="polaroid-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-7 pt-2"><div class="perspective-1000 h-[390px] cursor-pointer group">
+          <div class="preserve-3d relative w-full h-full rounded-2xl shadow-xl">
+            <!-- FRONT OF POLAROID -->
+            <div class="backface-hidden absolute inset-0 bg-white rounded-2xl p-3.5 pb-5 flex flex-col justify-between border border-amber-900/10 shadow-lg">
+              <div class="relative w-full h-64 rounded-xl overflow-hidden bg-stone-100 flex items-center justify-center">
+                <img src="./2Index_files/0FDA4953-853A-4B7E-920B-47482DBEFF6D.JPG" alt="Where Your Magic Began" class="w-full h-full object-cover rotate-photo-upright transition-transform duration-500" onerror="this.src='https://placehold.co/400x500/f7e3d4/3a261d?text=Sweet+Memory+1'">
+                <label class="upload-trigger absolute bottom-2 right-2 px-2.5 py-1 rounded-full bg-black/60 hover:bg-black/85 text-white text-[10px] font-medium backdrop-blur-sm cursor-pointer transition opacity-85 hover:opacity-100 flex items-center gap-1">
+                  <span>📷 Swap</span>
+                  <input type="file" accept="image/*" onchange="uploadPolaroidPhoto(event, 0)" class="hidden">
+                </label>
+              </div>
+              <div class="pt-3 text-center">
+                <p class="font-script text-2xl text-[#2d1b12] leading-tight">Where Your Magic Began</p>
+                <p class="text-[11px] uppercase tracking-wider text-amber-800/75 mt-0.5">Chapter I • Pure Innocence • Tap to Flip ↻</p>
+              </div>
+            </div>
+
+            <!-- BACK OF POLAROID (HIDDEN NOTE) -->
+            <div class="backface-hidden rotate-y-180 absolute inset-0 bg-[#fff9f0] rounded-2xl p-6 flex flex-col justify-between border-2 border-rose-300/60 shadow-xl text-[#3a261d]">
+              <div class="flex items-center justify-between border-b border-amber-900/15 pb-2">
+                <span class="text-[11px] font-bold uppercase tracking-widest text-rose-700">Secret Memory #1</span>
+                <span class="text-sm">💌</span>
+              </div>
+              <p class="font-letter italic text-lg sm:text-xl leading-relaxed text-center my-auto">
+                "Even as a tiny little angel taking your first steps, your smile already carried the brightest magic in the world."
+              </p>
+              <div class="text-center text-[11px] text-amber-900/60 pt-2 border-t border-amber-900/10">
+                Tap again to view photo ↺
+              </div>
+            </div>
+          </div>
+        </div><div class="perspective-1000 h-[390px] cursor-pointer group">
+          <div class="preserve-3d relative w-full h-full rounded-2xl shadow-xl">
+            <!-- FRONT OF POLAROID -->
+            <div class="backface-hidden absolute inset-0 bg-white rounded-2xl p-3.5 pb-5 flex flex-col justify-between border border-amber-900/10 shadow-lg">
+              <div class="relative w-full h-64 rounded-xl overflow-hidden bg-stone-100 flex items-center justify-center">
+                <img src="./2Index_files/424D2A50-F6DE-4588-B70E-8EC8A9F020C1.JPG" alt="Little Smiles &amp; Big Dreams" class="w-full h-full object-cover  transition-transform duration-500" onerror="this.src='https://placehold.co/400x500/f7e3d4/3a261d?text=Sweet+Memory+2'">
+                <label class="upload-trigger absolute bottom-2 right-2 px-2.5 py-1 rounded-full bg-black/60 hover:bg-black/85 text-white text-[10px] font-medium backdrop-blur-sm cursor-pointer transition opacity-85 hover:opacity-100 flex items-center gap-1">
+                  <span>📷 Swap</span>
+                  <input type="file" accept="image/*" onchange="uploadPolaroidPhoto(event, 1)" class="hidden">
+                </label>
+              </div>
+              <div class="pt-3 text-center">
+                <p class="font-script text-2xl text-[#2d1b12] leading-tight">Little Smiles &amp; Big Dreams</p>
+                <p class="text-[11px] uppercase tracking-wider text-amber-800/75 mt-0.5">Chapter II • Golden Childhood • Tap to Flip ↻</p>
+              </div>
+            </div>
+
+            <!-- BACK OF POLAROID (HIDDEN NOTE) -->
+            <div class="backface-hidden rotate-y-180 absolute inset-0 bg-[#fff9f0] rounded-2xl p-6 flex flex-col justify-between border-2 border-rose-300/60 shadow-xl text-[#3a261d]">
+              <div class="flex items-center justify-between border-b border-amber-900/15 pb-2">
+                <span class="text-[11px] font-bold uppercase tracking-widest text-rose-700">Secret Memory #2</span>
+                <span class="text-sm">💌</span>
+              </div>
+              <p class="font-letter italic text-lg sm:text-xl leading-relaxed text-center my-auto">
+                "Look at that adorable school-day grin! Little did you know back then how deeply someone would fall in love with that exact same smile."
+              </p>
+              <div class="text-center text-[11px] text-amber-900/60 pt-2 border-t border-amber-900/10">
+                Tap again to view photo ↺
+              </div>
+            </div>
+          </div>
+        </div><div class="perspective-1000 h-[390px] cursor-pointer group">
+          <div class="preserve-3d relative w-full h-full rounded-2xl shadow-xl">
+            <!-- FRONT OF POLAROID -->
+            <div class="backface-hidden absolute inset-0 bg-white rounded-2xl p-3.5 pb-5 flex flex-col justify-between border border-amber-900/10 shadow-lg">
+              <div class="relative w-full h-64 rounded-xl overflow-hidden bg-stone-100 flex items-center justify-center">
+                <img src="./2Index_files/4036A769-492A-484D-88FC-86BF18BC9AEE.JPG" alt="Sunshine By The Sea" class="w-full h-full object-cover  transition-transform duration-500" onerror="this.src='https://placehold.co/400x500/f7e3d4/3a261d?text=Sweet+Memory+3'">
+                <label class="upload-trigger absolute bottom-2 right-2 px-2.5 py-1 rounded-full bg-black/60 hover:bg-black/85 text-white text-[10px] font-medium backdrop-blur-sm cursor-pointer transition opacity-85 hover:opacity-100 flex items-center gap-1">
+                  <span>📷 Swap</span>
+                  <input type="file" accept="image/*" onchange="uploadPolaroidPhoto(event, 2)" class="hidden">
+                </label>
+              </div>
+              <div class="pt-3 text-center">
+                <p class="font-script text-2xl text-[#2d1b12] leading-tight">Sunshine By The Sea</p>
+                <p class="text-[11px] uppercase tracking-wider text-amber-800/75 mt-0.5">Chapter III • Radiant Soul • Tap to Flip ↻</p>
+              </div>
+            </div>
+
+            <!-- BACK OF POLAROID (HIDDEN NOTE) -->
+            <div class="backface-hidden rotate-y-180 absolute inset-0 bg-[#fff9f0] rounded-2xl p-6 flex flex-col justify-between border-2 border-rose-300/60 shadow-xl text-[#3a261d]">
+              <div class="flex items-center justify-between border-b border-amber-900/15 pb-2">
+                <span class="text-[11px] font-bold uppercase tracking-widest text-rose-700">Secret Memory #3</span>
+                <span class="text-sm">💌</span>
+              </div>
+              <p class="font-letter italic text-lg sm:text-xl leading-relaxed text-center my-auto">
+                "Standing by the waves with the Taj behind you, yet nothing in the entire frame shines brighter than your eyes."
+              </p>
+              <div class="text-center text-[11px] text-amber-900/60 pt-2 border-t border-amber-900/10">
+                Tap again to view photo ↺
+              </div>
+            </div>
+          </div>
+        </div><div class="perspective-1000 h-[390px] cursor-pointer group">
+          <div class="preserve-3d relative w-full h-full rounded-2xl shadow-xl">
+            <!-- FRONT OF POLAROID -->
+            <div class="backface-hidden absolute inset-0 bg-white rounded-2xl p-3.5 pb-5 flex flex-col justify-between border border-amber-900/10 shadow-lg">
+              <div class="relative w-full h-64 rounded-xl overflow-hidden bg-stone-100 flex items-center justify-center">
+                <img src="./2Index_files/AE9C3A16-DE40-4869-9D84-DB212014DF92.JPG" alt="Grace In Every Step" class="w-full h-full object-cover  transition-transform duration-500" onerror="this.src='https://placehold.co/400x500/f7e3d4/3a261d?text=Sweet+Memory+4'">
+                <label class="upload-trigger absolute bottom-2 right-2 px-2.5 py-1 rounded-full bg-black/60 hover:bg-black/85 text-white text-[10px] font-medium backdrop-blur-sm cursor-pointer transition opacity-85 hover:opacity-100 flex items-center gap-1">
+                  <span>📷 Swap</span>
+                  <input type="file" accept="image/*" onchange="uploadPolaroidPhoto(event, 3)" class="hidden">
+                </label>
+              </div>
+              <div class="pt-3 text-center">
+                <p class="font-script text-2xl text-[#2d1b12] leading-tight">Grace In Every Step</p>
+                <p class="text-[11px] uppercase tracking-wider text-amber-800/75 mt-0.5">Chapter IV • Forever Mine • Tap to Flip ↻</p>
+              </div>
+            </div>
+
+            <!-- BACK OF POLAROID (HIDDEN NOTE) -->
+            <div class="backface-hidden rotate-y-180 absolute inset-0 bg-[#fff9f0] rounded-2xl p-6 flex flex-col justify-between border-2 border-rose-300/60 shadow-xl text-[#3a261d]">
+              <div class="flex items-center justify-between border-b border-amber-900/15 pb-2">
+                <span class="text-[11px] font-bold uppercase tracking-widest text-rose-700">Secret Memory #4</span>
+                <span class="text-sm">💌</span>
+              </div>
+              <p class="font-letter italic text-lg sm:text-xl leading-relaxed text-center my-auto">
+                "Every time I see you smile like this, my heart whispers 'Qubool Hai' all over again. Happy Birthday, my love!"
+              </p>
+              <div class="text-center text-[11px] text-amber-900/60 pt-2 border-t border-amber-900/10">
+                Tap again to view photo ↺
+              </div>
+            </div>
+          </div>
+        </div></div>
+
+        <!-- Next Stage Button -->
+        <div class="text-center pt-4">
+          <button id="stage-2-next-btn" onclick="completeAndNext(2)" class="px-7 py-3.5 rounded-full bg-[#2d1b12] text-amber-100 font-medium text-sm sm:text-base shadow-xl hover:bg-[#44291b] transition transform hover:scale-105 inline-flex items-center gap-2">
+            <span>Unseal the Crimson Wax Letters</span>
+            <span>→</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- STAGE 3: CRIMSON WAX-SEALED LETTERS                       -->
+    <!-- ========================================================= -->
+    <section id="stage-3" class="stage-section min-h-[calc(100vh-70px)] px-4 py-10">
+      <div class="max-w-4xl mx-auto space-y-8">
+        <!-- Header -->
+        <div class="text-center space-y-3">
+          <span class="inline-block px-4 py-1 rounded-full bg-rose-500/15 border border-rose-400/30 text-rose-200 text-xs uppercase tracking-widest">
+            Chapter III • Ink &amp; Candlelight
+          </span>
+          <h2 class="font-serif-editorial text-3xl sm:text-5xl font-bold text-amber-100">
+            Letters Sealed in Crimson Wax
+          </h2>
+          <p class="text-sm sm:text-base text-amber-100/75 max-w-xl mx-auto">
+            Select an envelope below, then <strong>click or press &amp; hold the crimson wax seal</strong> to crack it open and watch the ink appear.
+          </p>
+        </div>
+
+        <!-- Envelope Selector Tabs -->
+        <div class="flex flex-wrap justify-center gap-3">
+          <button onclick="selectEnvelope(0)" id="env-tab-0" class="env-tab px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-amber-300 text-stone-950 shadow-lg transition">
+            💌 Open On Your Birthday
+          </button>
+          <button onclick="selectEnvelope(1)" id="env-tab-1" class="env-tab px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-white/10 text-amber-100 border border-white/15 hover:bg-white/15 transition">
+            🌙 Open When You Miss Me
+          </button>
+          <button onclick="selectEnvelope(2)" id="env-tab-2" class="env-tab px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-white/10 text-amber-100 border border-white/15 hover:bg-white/15 transition">
+            ✨ A Promise For Tomorrow
+          </button>
+        </div>
+
+        <!-- Interactive Wax-Sealed Envelope Card -->
+        <div id="envelope-stage-box" class="relative max-w-2xl mx-auto">
+          <!-- Sealed View -->
+          <div id="sealed-envelope-view" class="relative rounded-3xl p-8 sm:p-12 bg-gradient-to-br from-[#3d1c22] via-[#2b1216] to-[#1f0c10] border-2 border-amber-300/30 shadow-[0_20px_60px_rgba(0,0,0,0.65)] text-center space-y-6 overflow-hidden">
+            <div class="absolute inset-x-0 top-0 h-28 border-b border-amber-200/15 bg-gradient-to-b from-white/5 to-transparent pointer-events-none"></div>
+
+            <div class="space-y-1 pt-2">
+              <p class="text-xs uppercase tracking-[0.25em] text-amber-300/70">Confidential • For Eyes Only</p>
+              <h3 id="envelope-front-title" class="font-script text-4xl sm:text-5xl text-amber-200">
+                Open On Your Birthday
+              </h3>
+              <p class="text-xs text-rose-200/70">Addressed to: <span class="her-name-display font-semibold">Sakhee</span></p>
+            </div>
+
+            <!-- Interactive Crimson Wax Seal -->
+            <div class="py-4 flex flex-col items-center justify-center gap-3">
+              <button id="wax-seal-btn" onmousedown="startMeltSeal()" onmouseup="cancelMeltSeal()" onmouseleave="cancelMeltSeal()" ontouchstart="startMeltSeal()" ontouchend="cancelMeltSeal()" onclick="instantBreakSeal()" class="wax-seal w-24 h-24 sm:w-28 sm:h-28 rounded-full flex flex-col items-center justify-center text-amber-100 border-4 border-rose-950/60 cursor-pointer select-none transform hover:scale-105 active:scale-95 transition relative">
+                <span class="font-script text-3xl sm:text-4xl drop-shadow">Q</span>
+                <span class="text-[9px] uppercase tracking-widest opacity-80">Break Seal</span>
+                <svg class="absolute inset-0 w-full h-full -rotate-90 pointer-events-none" viewBox="0 0 100 100">
+                  <circle id="seal-progress-circle" cx="50" cy="50" r="46" fill="none" stroke="#f3c677" stroke-width="4" stroke-dasharray="289" stroke-dashoffset="289" stroke-linecap="round" style="stroke-dashoffset: 289;"></circle>
+                </svg>
+              </button>
+              <span class="text-xs text-amber-200/75 animate-pulse">Tap or press &amp; hold the wax seal to unseal</span>
+            </div>
+          </div>
+
+          <!-- Unfolded Parchment Letter View -->
+          <div id="unfolded-letter-view" class="hidden rounded-3xl p-6 sm:p-12 bg-[#fdf6e9] text-[#2c1d11] shadow-[0_25px_70px_rgba(0,0,0,0.75)] border border-amber-900/20 relative">
+            <div class="flex items-center justify-between border-b border-amber-900/15 pb-3 mb-6 text-xs text-amber-900/70">
+              <span id="letter-date-label">Birthday Edition • Written by Candlelight</span>
+              <button onclick="resealEnvelope()" class="px-3 py-1 rounded-full bg-amber-900/10 hover:bg-amber-900/20 text-amber-950 font-medium transition">
+                Re-seal Envelope
+              </button>
+            </div>
+
+            <h3 id="letter-salutation" class="font-script text-3xl sm:text-4xl text-[#8f1d2c] mb-4">
+              My Dearest Love,
+            </h3>
+
+            <div id="letter-body-text" class="font-letter text-lg sm:text-xl leading-relaxed space-y-4 min-h-[180px] whitespace-pre-line"></div>
+
+            <div class="mt-8 pt-4 border-t border-amber-900/10 flex items-end justify-between">
+              <div>
+                <p class="font-letter italic text-base text-amber-900/80">Forever yours, in every lifetime,</p>
+                <p id="letter-signature" class="font-script text-3xl text-[#8f1d2c] mt-1">Yours Always ♥</p>
+              </div>
+              <span class="text-2xl opacity-70">🖋️</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Next Stage Button -->
+        <div class="text-center pt-2">
+          <button onclick="completeAndNext(3)" class="px-7 py-3.5 rounded-full bg-gradient-to-r from-amber-300 to-rose-300 text-stone-950 font-semibold text-sm sm:text-base shadow-xl hover:scale-105 transition transform inline-flex items-center gap-2">
+            <span>Enter the Ink &amp; Petal Anthology</span>
+            <span>→</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- STAGE 4: THE INK & PETAL ANTHOLOGY (POETRY PAGE)          -->
+    <!-- ========================================================= -->
+    <section id="stage-4" class="stage-section min-h-[calc(100vh-70px)] px-4 py-10">
+      <div class="max-w-6xl mx-auto space-y-8">
+        <!-- Header -->
+        <div class="text-center space-y-3 max-w-2xl mx-auto">
+          <span class="inline-block px-4 py-1 rounded-full bg-purple-400/15 border border-purple-300/30 text-purple-200 text-xs uppercase tracking-widest">
+            Chapter IV • Verses Written From My Soul
+          </span>
+          <h2 class="font-serif-editorial text-3xl sm:text-5xl font-bold text-rose-100">
+            The Ink &amp; Petal Anthology
+          </h2>
+          <p class="text-sm sm:text-base text-purple-200/80">
+            Three poems penned straight from my heart for you. <strong>Tap each card</strong> to unfold the verses, or click <strong>Focus View</strong> to read in full-screen tranquility while <em>"Qubool Hai"</em> plays.
+          </p>
+        </div>
+
+        <!-- Poetry Cards Grid -->
+        <div id="poetry-grid" class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-start"><div class="rounded-3xl p-6 sm:p-7 bg-white/10 backdrop-blur-lg border border-purple-200/20 hover:border-rose-300/50 shadow-xl transition-all duration-500 cursor-pointer flex flex-col justify-between group">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-0.5 rounded-full bg-rose-400/20 text-rose-200 text-[11px] font-medium">कविता १ • Marathi Verse</span>
+              <button type="button" onclick="openPoetrySpotlight(0)" class="spotlight-trigger px-2.5 py-1 rounded-full bg-amber-300/15 hover:bg-amber-300/30 border border-amber-300/30 text-amber-200 text-[11px] font-medium transition flex items-center gap-1" title="Read in Fullscreen Focus View">
+                <span>✨ Focus View</span>
+              </button>
+            </div>
+            <h3 class="font-devanagari-title text-2xl sm:text-3xl text-amber-100 tracking-wide pt-1">तू माझीच आहेस</h3>
+            <p class="font-devanagari-body italic text-sm text-purple-200/80">"किती दुरावा येऊ दे मी त्याला झेलेल..."</p>
+            <div class="poem-full-verses  pt-4 border-t border-white/15 font-devanagari-body text-base sm:text-[17px] leading-[1.95] text-rose-50 whitespace-pre-line">
+              किती दुरावा येऊ दे मी त्याला झेलेल,
+किती उंच असू दे तीटवर मी झेपेल,
+तू नसली तर अपूर्ण माझं आयुष्य वाटेल,
+तू नसता मी कसा मलाच माझा दिसेल,
+तू माझी हिम्मत, तू माझी साथ आहे,
+तुला सोडून मी फक्त एक पोकळ प्रश्न आहे,
+मला ना दूर होईचय ना तुला कधी करणार,
+तू माझा हट्ट आहे जो मी नक्की मिळवणार,
+तू माझ्या आयुष्यातली एकच इच्छा आहेस,
+कसा सोडून देऊ तुला तू फक्त माझीच आहेस….
+            </div>
+          </div>
+          <div class="pt-5 mt-4 border-t border-white/10 text-xs text-amber-200/85 font-medium flex items-center justify-between">
+            <span class="poem-tap-hint">Unfolded in ink ✨</span>
+            <span class="text-rose-300 group-hover:scale-125 transition">🌹 #1</span>
+          </div>
+        </div><div class="rounded-3xl p-6 sm:p-7 bg-white/10 backdrop-blur-lg border border-purple-200/20 hover:border-rose-300/50 shadow-xl transition-all duration-500 cursor-pointer flex flex-col justify-between group">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-0.5 rounded-full bg-rose-400/20 text-rose-200 text-[11px] font-medium">कविता २ • Marathi Verse</span>
+              <button type="button" onclick="openPoetrySpotlight(1)" class="spotlight-trigger px-2.5 py-1 rounded-full bg-amber-300/15 hover:bg-amber-300/30 border border-amber-300/30 text-amber-200 text-[11px] font-medium transition flex items-center gap-1" title="Read in Fullscreen Focus View">
+                <span>✨ Focus View</span>
+              </button>
+            </div>
+            <h3 class="font-devanagari-title text-2xl sm:text-3xl text-amber-100 tracking-wide pt-1">तू सखी आहेस</h3>
+            <p class="font-devanagari-body italic text-sm text-purple-200/80">"तू प्रिय तूच सौदामिनी तूच माझी अर्धांगिनी आहेस..."</p>
+            <div class="poem-full-verses hidden pt-4 border-t border-white/15 font-devanagari-body text-base sm:text-[17px] leading-[1.95] text-rose-50 whitespace-pre-line">
+              तू प्रिय तूच सौदामिनी तूच माझी अर्धांगिनी आहेस,
+तू माझी इच्छा,प्रार्थना आणि केलेली उपासना आहेस,
+तुला जे म्हणावं ते सगळच अपूर्ण वाटेल,
+इतकी तू चंचल मनाची माझी प्रार्थना आहेस,
+अपेक्षा नाही तुझ्या कडून कसलीच मला,
+नासक्या ह्या जगत तू एकुलती एक प्रिय मला,
+मी कुठला परिपूर्ण नाही की तुझा होऊ शकेल,
+इतकं नक्कीच तुला मी माझी नक्कीच बनवू शकेल,
+तू राधा रुच रुखमिनी तूच माझी वल्लभा आहेस,
+चंद्र मी चाकोर तू एकुलती एक माझी सखी आहेस…
+            </div>
+          </div>
+          <div class="pt-5 mt-4 border-t border-white/10 text-xs text-amber-200/85 font-medium flex items-center justify-between">
+            <span class="poem-tap-hint">Tap to unfold verses 🌸</span>
+            <span class="text-rose-300 group-hover:scale-125 transition">🌹 #2</span>
+          </div>
+        </div><div class="rounded-3xl p-6 sm:p-7 bg-white/10 backdrop-blur-lg border border-purple-200/20 hover:border-rose-300/50 shadow-xl transition-all duration-500 cursor-pointer flex flex-col justify-between group">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-0.5 rounded-full bg-rose-400/20 text-rose-200 text-[11px] font-medium">कविता ३ • Birthday Special</span>
+              <button type="button" onclick="openPoetrySpotlight(2)" class="spotlight-trigger px-2.5 py-1 rounded-full bg-amber-300/15 hover:bg-amber-300/30 border border-amber-300/30 text-amber-200 text-[11px] font-medium transition flex items-center gap-1" title="Read in Fullscreen Focus View">
+                <span>✨ Focus View</span>
+              </button>
+            </div>
+            <h3 class="font-devanagari-title text-2xl sm:text-3xl text-amber-100 tracking-wide pt-1">आज उसका जन्मदिन है</h3>
+            <p class="font-devanagari-body italic text-sm text-purple-200/80">"आज उसका जन्मदिन हैं, मानो त्योहारो सा खिलता ये दिन है..."</p>
+            <div class="poem-full-verses hidden pt-4 border-t border-white/15 font-devanagari-body text-base sm:text-[17px] leading-[1.95] text-rose-50 whitespace-pre-line">
+              आज उसका जन्मदिन हैं,
+मानो त्योहारो सा खिलता ये दिन है,
+लाख ख्वाइशे लाख तम्मनाओं का ये पल है,
+हर मुस्कुराहट उसके अपने नखरों का ये दिन है,
+सोचता हूँ उसके पास होता तो त्योहारों सा मनाता,
+घूमता, फिरता, उसके साथ मिलकर जश्न मनाता,
+तोफ़ो से उसे घिरा देता,
+उसके नख़रे संभालकर मुस्कुरा देता,
+मैं नज़दीक बेइंतहा मोहब्बत करता,
+उसका ये दिन उसके लिए ख़ास बनाता,
+आज मैं उसको अपना बनाता,
+और मैं ख़ुद उसका बन जाता…
+            </div>
+          </div>
+          <div class="pt-5 mt-4 border-t border-white/10 text-xs text-amber-200/85 font-medium flex items-center justify-between">
+            <span class="poem-tap-hint">Tap to unfold verses 🌸</span>
+            <span class="text-rose-300 group-hover:scale-125 transition">🌹 #3</span>
+          </div>
+        </div></div>
+
+        <!-- Next Stage Button -->
+        <div class="text-center pt-4">
+          <button onclick="completeAndNext(4)" class="px-8 py-3.5 rounded-full bg-gradient-to-r from-rose-400 via-fuchsia-400 to-amber-300 text-slate-950 font-semibold text-sm sm:text-base shadow-[0_0_30px_rgba(244,114,182,0.45)] hover:scale-105 transition transform inline-flex items-center gap-2">
+            <span>Proceed to Your Birthday Finale</span>
+            <span>🎂</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fullscreen Intimate Poetry Spotlight Modal ("Focus View") -->
+    <div id="poetry-spotlight-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-[#0f0918]/92 backdrop-blur-xl p-4 sm:p-6">
+      <div class="relative max-w-2xl w-full rounded-3xl bg-gradient-to-br from-[#2a1938] via-[#1d1229] to-[#150d20] border border-amber-300/35 p-6 sm:p-10 text-rose-50 shadow-[0_25px_80px_rgba(0,0,0,0.85)] max-h-[90vh] overflow-y-auto space-y-6">
+        <div class="flex items-center justify-between border-b border-white/10 pb-4">
+          <span id="spotlight-poem-tag" class="px-3.5 py-1 rounded-full bg-rose-500/20 border border-rose-300/30 text-rose-200 text-xs font-medium">
+            कविता • Poetry
+          </span>
+          <button onclick="closePoetrySpotlight()" class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-sm transition">
+            ✕
+          </button>
+        </div>
+
+        <div class="text-center space-y-2">
+          <p class="text-xs uppercase tracking-[0.25em] text-amber-300/75">Dedicated to <span class="her-name-display">Sakhee</span></p>
+          <h3 id="spotlight-poem-title" class="font-devanagari-title text-3xl sm:text-4xl text-amber-200 tracking-wide">
+            तू माझीच आहेस
+          </h3>
+        </div>
+
+        <div id="spotlight-poem-verses" class="font-devanagari-body text-lg sm:text-xl leading-[2.05] text-center text-rose-50/95 whitespace-pre-line py-4 px-3 sm:px-6 bg-black/25 rounded-2xl border border-white/10">
+        </div>
+
+        <div class="flex items-center justify-between pt-2 text-xs text-amber-200/85">
+          <button onclick="navigateSpotlightPoem(-1)" class="px-4 py-2 rounded-full bg-white/10 hover:bg-white/20 transition">
+            ← Previous Poem
+          </button>
+          <span id="spotlight-poem-counter" class="opacity-75 font-semibold">1 / 3</span>
+          <button onclick="navigateSpotlightPoem(1)" class="px-4 py-2 rounded-full bg-white/10 hover:bg-white/20 transition">
+            Next Poem →
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========================================================= -->
+    <!-- STAGE 5: GRAND BIRTHDAY FINALE (CAKE & FIREWORKS)         -->
+    <!-- ========================================================= -->
+    <section id="stage-5" class="stage-section min-h-[calc(100vh-70px)] px-4 py-8 relative overflow-hidden">
+      <!-- Fullscreen Fireworks Canvas -->
+      <canvas id="fireworks-canvas" class="fixed inset-0 w-full h-full pointer-events-none z-20" width="1440" height="785"></canvas>
+
+      <div class="max-w-3xl mx-auto text-center space-y-6 relative z-30">
+        <div class="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-amber-400/15 border border-amber-300/30 text-amber-200 text-xs uppercase tracking-widest">
+          <span>Grand Finale • Make A Wish</span>
+        </div>
+
+        <h2 class="font-script text-5xl sm:text-7xl text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-rose-300 to-amber-200">
+          Happy Birthday, <span class="her-name-display">Sakhee</span>!
+        </h2>
+
+        <p id="cake-instruction" class="text-sm sm:text-base text-amber-100/85 max-w-lg mx-auto">🎉 Wish sent to the stars! May every dream you hold come true!</p>
+
+        <!-- Interactive Glowing Birthday Cake -->
+        <div onclick="blowOutCandles()" class="relative mx-auto w-full max-w-sm pt-12 pb-6 select-none cursor-pointer group">
+          <!-- Candles Row -->
+          <div id="candles-container" class="flex justify-center items-end gap-6 mb-[-10px] relative z-20">
+            <div class="candle-unit flex flex-col items-center">
+              <div class="candle-flame w-4 h-7 rounded-full mb-1 transition-all duration-500" style="opacity: 0; transform: scale(0.1) translateY(-12px);"></div>
+              <div class="w-3 h-14 rounded-t-md bg-gradient-to-b from-rose-200 via-pink-300 to-rose-400 border border-white/40 shadow"></div>
+            </div>
+            <div class="candle-unit flex flex-col items-center -translate-y-2">
+              <div class="candle-flame w-5 h-8 rounded-full mb-1 transition-all duration-500" style="opacity: 0; transform: scale(0.1) translateY(-12px);"></div>
+              <div class="w-3.5 h-16 rounded-t-md bg-gradient-to-b from-amber-100 via-amber-300 to-amber-500 border border-white/40 shadow"></div>
+            </div>
+            <div class="candle-unit flex flex-col items-center">
+              <div class="candle-flame w-4 h-7 rounded-full mb-1 transition-all duration-500" style="opacity: 0; transform: scale(0.1) translateY(-12px);"></div>
+              <div class="w-3 h-14 rounded-t-md bg-gradient-to-b from-rose-200 via-pink-300 to-rose-400 border border-white/40 shadow"></div>
+            </div>
+          </div>
+
+          <!-- Top Cake Tier -->
+          <div class="mx-auto w-48 h-16 rounded-t-3xl bg-gradient-to-r from-rose-300 via-pink-200 to-rose-300 border-b-4 border-rose-400/50 shadow-inner relative flex items-center justify-center">
+            <span class="font-script text-xl text-rose-900">Qubool Hai ♥</span>
+          </div>
+
+          <!-- Bottom Cake Tier -->
+          <div class="mx-auto w-64 h-24 rounded-t-2xl rounded-b-3xl bg-gradient-to-r from-amber-200 via-amber-100 to-amber-200 border-t-4 border-rose-400 shadow-[0_20px_50px_rgba(243,198,119,0.3)] flex flex-col items-center justify-center px-4">
+            <span class="font-serif-editorial text-xs uppercase tracking-widest text-amber-900/70">Celebrating</span>
+            <span class="her-name-display font-script text-3xl text-rose-800">Sakhee</span>
+          </div>
+
+          <!-- Cake Stand -->
+          <div class="mx-auto w-72 h-3 rounded-full bg-gradient-to-r from-amber-400/40 via-amber-200 to-amber-400/40 mt-1 shadow-lg"></div>
+        </div>
+
+        <!-- Blow Out Controls -->
+        <div id="blow-controls" class="flex flex-wrap items-center justify-center gap-3 hidden">
+          <button onclick="blowOutCandles()" class="px-7 py-3.5 rounded-full bg-gradient-to-r from-amber-400 via-rose-400 to-pink-500 text-slate-950 font-bold text-sm sm:text-base shadow-[0_0_30px_rgba(255,107,139,0.55)] hover:scale-105 active:scale-95 transition transform flex items-center gap-2">
+            <span>🌬️ Blow Out Candles</span>
+          </button>
+
+          <button id="mic-blow-btn" onclick="enableMicBlowDetection()" class="px-5 py-3.5 rounded-full bg-white/10 hover:bg-white/20 border border-amber-300/30 text-amber-200 text-xs sm:text-sm font-medium transition flex items-center gap-2">
+            <span>🎙️ Blow via Microphone</span>
+          </button>
+        </div>
+
+        <!-- Final Keepsake Celebration Card (Revealed after blowing candles) -->
+        <div id="final-keepsake-card" class="max-w-xl mx-auto p-7 sm:p-9 rounded-3xl bg-gradient-to-br from-amber-200/15 via-rose-500/15 to-amber-300/10 border border-amber-300/40 backdrop-blur-xl shadow-2xl space-y-4">
+          <div class="text-3xl">🎆🥂✨</div>
+          <h3 class="font-script text-4xl sm:text-5xl text-amber-200">
+            Qubool Hai, Always &amp; Forever
+          </h3>
+          <p class="font-letter text-lg sm:text-xl text-amber-50/90 leading-relaxed">
+            May every star in the sky guide your dreams, may every page of your life be filled with laughter, and may you always know how deeply, endlessly you are loved. Happy Birthday, <span class="her-name-display text-rose-300 font-semibold">Sakhee</span>!
+          </p>
+          <div class="pt-2 flex flex-wrap justify-center gap-3">
+            <button onclick="launchFireworkBurst()" class="px-5 py-2.5 rounded-full bg-amber-300 text-slate-950 font-semibold text-xs sm:text-sm hover:bg-amber-200 transition">
+              🎇 Launch More Fireworks
+            </button>
+            <button onclick="navigateToStage(1)" class="px-5 py-2.5 rounded-full bg-white/10 hover:bg-white/20 border border-white/20 text-xs sm:text-sm transition">
+              ↺ Replay Journey
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================================= -->
+  <!-- FLOATING GLASSMORPHIC MUSIC PILL ("QUBOOL HAI — HAQ")     -->
+  <!-- ========================================================= -->
+  <div class="fixed bottom-4 right-4 left-4 sm:left-auto sm:w-80 z-50">
+    <div class="rounded-full bg-[#130e1f]/90 backdrop-blur-xl border border-amber-300/35 px-3.5 py-2.5 shadow-[0_12px_40px_rgba(0,0,0,0.65)] flex items-center gap-3 text-white">
+      <!-- Spinning Vinyl Disc -->
+      <div id="vinyl-disc" class="w-11 h-11 rounded-full bg-gradient-to-tr from-stone-950 via-stone-800 to-stone-900 border-2 border-amber-300/50 flex items-center justify-center shrink-0 shadow-inner relative vinyl-spinning">
+        <div class="w-3.5 h-3.5 rounded-full bg-gradient-to-r from-rose-500 to-amber-400 border border-black"></div>
+      </div>
+
+      <!-- Track Info & Equalizer -->
+      <div class="flex-1 min-w-0">
+        <div class="flex items-center gap-2">
+          <p class="text-xs sm:text-sm font-semibold text-amber-200 truncate">Qubool Hai — Haq</p>
+          <div id="eq-bars" class="flex items-end gap-0.5 h-3.5 shrink-0 eq-playing">
+            <span class="eq-bar"></span>
+            <span class="eq-bar"></span>
+            <span class="eq-bar"></span>
+            <span class="eq-bar"></span>
+          </div>
+        </div>
+        <p id="music-status-label" class="text-[11px] text-slate-300/80 truncate">Playing: Qubool 🌙From Haq Armaan Khan Haq Soulful Lyrical Status New Song 2025 #shorts #trending 🔥.mp3</p>
+      </div>
+
+      <!-- Play / Pause Button -->
+      <button id="music-toggle-btn" onclick="toggleMusicPlayback()" aria-label="Play or Pause Qubool Hai" class="w-10 h-10 rounded-full bg-gradient-to-r from-rose-500 to-amber-400 text-slate-950 font-bold flex items-center justify-center shadow-lg hover:scale-105 transition shrink-0">❚❚</button>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- CUSTOMIZE / PERSONALIZE MODAL                             -->
+  <!-- ========================================================= -->
+  <div id="customize-modal" class="fixed inset-0 z-50 items-center justify-center bg-black/75 backdrop-blur-md p-4 hidden">
+    <div class="bg-[#181226] border border-amber-300/30 rounded-3xl max-w-lg w-full p-6 text-white shadow-2xl space-y-5 max-h-[88vh] overflow-y-auto">
+      <div class="flex items-center justify-between border-b border-white/10 pb-3">
+        <h3 class="font-serif-editorial text-xl text-amber-200 font-bold">✨ Personalize Her Gift</h3>
+        <button onclick="toggleCustomizeModal()" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center">✕</button>
+      </div>
+
+      <div class="space-y-4 text-sm">
+        <div>
+          <label class="block text-xs text-amber-200/80 mb-1">Her Name / Nickname</label>
+          <input id="custom-her-name" type="text" placeholder="e.g., My Love, Jaan..." class="w-full px-3.5 py-2 rounded-xl bg-black/40 border border-white/15 focus:outline-none focus:border-amber-300">
+        </div>
+
+        <div>
+          <label class="block text-xs text-amber-200/80 mb-1">Your Signature (on Letters)</label>
+          <input id="custom-your-name" type="text" placeholder="e.g., Yours Always ♥" class="w-full px-3.5 py-2 rounded-xl bg-black/40 border border-white/15 focus:outline-none focus:border-amber-300">
+        </div>
+
+        <div>
+          <label class="block text-xs text-amber-200/80 mb-1">Edit Birthday Letter (Envelope 1)</label>
+          <textarea id="custom-letter-1" rows="4" class="w-full px-3.5 py-2 rounded-xl bg-black/40 border border-white/15 focus:outline-none focus:border-amber-300 text-xs leading-relaxed"></textarea>
+        </div>
+
+        <div>
+          <label class="block text-xs text-amber-200/80 mb-1">Swap Audio Track (.mp3 / .m4a)</label>
+          <input type="file" accept="audio/*" onchange="handleCustomSongUpload(event)" class="w-full text-xs text-slate-300 file:mr-3 file:py-2 file:px-4 file:rounded-full file:border-0 file:bg-amber-300 file:text-slate-950 file:font-semibold hover:file:bg-amber-200">
+        </div>
+      </div>
+
+      <div class="flex items-center justify-between pt-2 border-t border-white/10">
+        <button onclick="resetAllPersonalization()" class="text-xs text-rose-300 hover:underline">Reset Defaults</button>
+        <button onclick="savePersonalization()" class="px-6 py-2.5 rounded-full bg-gradient-to-r from-rose-500 to-amber-400 text-slate-950 font-semibold text-sm shadow-lg">
+          Save &amp; Apply
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- JAVASCRIPT LOGIC                                          -->
+  <!-- ========================================================= -->
+  <script>
+    /*************************************************************
+     * 1. STATE, EMBEDDED PHOTOS, POEMS & ENVELOPES DATA         *
+     *************************************************************/
+    const EMBEDDED_PHOTOS = [
+      {
+        id: 0,
+        title: "Where Your Magic Began",
+        date: "Chapter I • Pure Innocence",
+        secretNote: "Even as a tiny little angel taking your first steps, your smile already carried the brightest magic in the world.",
+        image: "0FDA4953-853A-4B7E-920B-47482DBEFF6D.JPG",
+        rotateUpright: true
+      },
+      {
+        id: 1,
+        title: "Little Smiles & Big Dreams",
+        date: "Chapter II • Golden Childhood",
+        secretNote: "Look at that adorable school-day grin! Little did you know back then how deeply someone would fall in love with that exact same smile.",
+        image: "424D2A50-F6DE-4588-B70E-8EC8A9F020C1.JPG",
+        rotateUpright: false
+      },
+      {
+        id: 2,
+        title: "Sunshine By The Sea",
+        date: "Chapter III • Radiant Soul",
+        secretNote: "Standing by the waves with the Taj behind you, yet nothing in the entire frame shines brighter than your eyes.",
+        image: "4036A769-492A-484D-88FC-86BF18BC9AEE.JPG",
+        rotateUpright: false
+      },
+      {
+        id: 3,
+        title: "Grace In Every Step",
+        date: "Chapter IV • Forever Mine",
+        secretNote: "Every time I see you smile like this, my heart whispers 'Qubool Hai' all over again. Happy Birthday, my love!",
+        image: "AE9C3A16-DE40-4869-9D84-DB212014DF92.JPG",
+        rotateUpright: false
+      }
+    ];
+
+    const defaultData = {
+      herName: "My Love",
+      yourName: "Yours Always ♥",
+      unlockedStages: [1],
+      currentStage: 1,
+      polaroids: EMBEDDED_PHOTOS,
+      envelopes: [
+        {
+          title: "Open On Your Birthday",
+          date: "Birthday Edition • Sealed with Love",
+          salutation: "My Dearest Love,",
+          body: "Happy Birthday to the woman who turned my ordinary days into poetry.\n\nWhen I look at you, I don't just see the person I love today—I see my best friend, my peace, and every tomorrow I ever wished for. Just like the melody of 'Qubool Hai', my heart chooses you effortlessly, completely, and without hesitation.\n\nMay this year bring you all the joy, warmth, and magic that you bring into my life every single day."
+        },
+        {
+          title: "Open When You Miss Me",
+          date: "Whenever Distance Feels Heavy",
+          salutation: "Hey Beautiful,",
+          body: "If you're reading this right now, close your eyes for five seconds and take a deep breath.\n\nNo matter how many miles or hours stand between us, you are carried in every heartbeat of mine. Look up at the same sky we share—my thoughts are right there with you, cheering you on and counting the moments until I see your smile again."
+        },
+        {
+          title: "A Promise For Tomorrow",
+          date: "Written in Permanent Ink",
+          salutation: "To My Forever Partner,",
+          body: "I promise to celebrate your loudest victories and hold your hand through your quietest storms.\n\nI promise to always listen, to never stop writing you little notes, and to keep reminding you how extraordinary you are—not just on your birthday, but on every ordinary Tuesday for the rest of our lives."
+        }
+      ],
+      poems: [
+        {
+          title: "तू माझीच आहेस",
+          tag: "कविता १ • Marathi Verse",
+          preview: "किती दुरावा येऊ दे मी त्याला झेलेल...",
+          verses: "किती दुरावा येऊ दे मी त्याला झेलेल,\nकिती उंच असू दे तीटवर मी झेपेल,\nतू नसली तर अपूर्ण माझं आयुष्य वाटेल,\nतू नसता मी कसा मलाच माझा दिसेल,\nतू माझी हिम्मत, तू माझी साथ आहे,\nतुला सोडून मी फक्त एक पोकळ प्रश्न आहे,\nमला ना दूर होईचय ना तुला कधी करणार,\nतू माझा हट्ट आहे जो मी नक्की मिळवणार,\nतू माझ्या आयुष्यातली एकच इच्छा आहेस,\nकसा सोडून देऊ तुला तू फक्त माझीच आहेस…."
+        },
+        {
+          title: "तू सखी आहेस",
+          tag: "कविता २ • Marathi Verse",
+          preview: "तू प्रिय तूच सौदामिनी तूच माझी अर्धांगिनी आहेस...",
+          verses: "तू प्रिय तूच सौदामिनी तूच माझी अर्धांगिनी आहेस,\nतू माझी इच्छा,प्रार्थना आणि केलेली उपासना आहेस,\nतुला जे म्हणावं ते सगळच अपूर्ण वाटेल,\nइतकी तू चंचल मनाची माझी प्रार्थना आहेस,\nअपेक्षा नाही तुझ्या कडून कसलीच मला,\nनासक्या ह्या जगत तू एकुलती एक प्रिय मला,\nमी कुठला परिपूर्ण नाही की तुझा होऊ शकेल,\nइतकं नक्कीच तुला मी माझी नक्कीच बनवू शकेल,\nतू राधा रुच रुखमिनी तूच माझी वल्लभा आहेस,\nचंद्र मी चाकोर तू एकुलती एक माझी सखी आहेस…"
+        },
+        {
+          title: "आज उसका जन्मदिन है",
+          tag: "कविता ३ • Birthday Special",
+          preview: "आज उसका जन्मदिन हैं, मानो त्योहारो सा खिलता ये दिन है...",
+          verses: "आज उसका जन्मदिन हैं,\nमानो त्योहारो सा खिलता ये दिन है,\nलाख ख्वाइशे लाख तम्मनाओं का ये पल है,\nहर मुस्कुराहट उसके अपने नखरों का ये दिन है,\nसोचता हूँ उसके पास होता तो त्योहारों सा मनाता,\nघूमता, फिरता, उसके साथ मिलकर जश्न मनाता,\nतोफ़ो से उसे घिरा देता,\nउसके नख़रे संभालकर मुस्कुरा देता,\nमैं नज़दीक बेइंतहा मोहब्बत करता,\nउसका ये दिन उसके लिए ख़ास बनाता,\nआज मैं उसको अपना बनाता,\nऔर मैं ख़ुद उसका बन जाता…"
+        }
+      ]
+    };
+
+    let appState = loadState();
+
+    function loadState() {
+      try {
+        const saved = localStorage.getItem("birthday_stars_ink_v3");
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          // Ensure embedded photos & exact poems remain intact unless user explicitly replaced a photo
+          const mergedPolaroids = defaultData.polaroids.map((defP, i) => {
+            if (parsed.polaroids && parsed.polaroids[i] && parsed.polaroids[i].customUploaded) {
+              return parsed.polaroids[i];
+            }
+            return defP;
+          });
+          return {
+            ...defaultData,
+            ...parsed,
+            polaroids: mergedPolaroids,
+            poems: defaultData.poems
+          };
+        }
+      } catch (e) {
+        console.warn("Could not load saved state:", e);
+      }
+      return JSON.parse(JSON.stringify(defaultData));
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem("birthday_stars_ink_v3", JSON.stringify(appState));
+      } catch (e) {
+        console.warn("Storage unavailable:", e);
+      }
+    }
+
+    function showToast(message) {
+      const banner = document.getElementById("toast-banner");
+      const text = document.getElementById("toast-text");
+      text.textContent = message;
+      banner.classList.remove("opacity-0", "-translate-y-3");
+      banner.classList.add("opacity-100", "translate-y-0");
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => {
+        banner.classList.add("opacity-0", "-translate-y-3");
+        banner.classList.remove("opacity-100", "translate-y-0");
+      }, 3400);
+    }
+
+    function applyNamesToDOM() {
+      document.querySelectorAll(".her-name-display").forEach(el => {
+        el.textContent = appState.herName || "My Love";
+      });
+      const sigEl = document.getElementById("letter-signature");
+      if (sigEl) sigEl.textContent = appState.yourName || "Yours Always ♥";
+    }
+
+    /*************************************************************
+     * 2. AUDIO ENGINE: EMBEDDED "QUBOOL HAI" MP3 + FALLBACK     *
+     *************************************************************/
+    let isPlayingMusic = false;
+    let synthInterval = null;
+    let audioCtx = null;
+
+    function startRomanticSynth() {
+      if (synthInterval) return;
+      try {
+        const AudioContext = window.AudioContext || window.webkitAudioContext;
+        if (!audioCtx) audioCtx = new AudioContext();
+        if (audioCtx.state === "suspended") audioCtx.resume();
+
+        const melodyNotes = [
+          293.66, 369.99, 440.00, 587.33, 554.37, 440.00, 369.99, 329.63,
+          246.94, 369.99, 440.00, 493.88, 440.00, 369.99, 329.63, 293.66
+        ];
+        let noteIndex = 0;
+
+        const playPluck = (freq) => {
+          if (!isPlayingMusic) return;
+          const now = audioCtx.currentTime;
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = "sine";
+          osc.frequency.setValueAtTime(freq, now);
+          gain.gain.setValueAtTime(0.001, now);
+          gain.gain.exponentialRampToValueAtTime(0.055, now + 0.08);
+          gain.gain.exponentialRampToValueAtTime(0.0008, now + 1.8);
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+          osc.start(now);
+          osc.stop(now + 1.85);
+        };
+
+        playPluck(melodyNotes[0]);
+        noteIndex = 1;
+        synthInterval = setInterval(() => {
+          playPluck(melodyNotes[noteIndex % melodyNotes.length]);
+          noteIndex++;
+        }, 680);
+      } catch (e) {}
+    }
+
+    function stopRomanticSynth() {
+      if (synthInterval) {
+        clearInterval(synthInterval);
+        synthInterval = null;
+      }
+    }
+
+    function updateMusicUI(playing, labelText) {
+      isPlayingMusic = playing;
+      const btn = document.getElementById("music-toggle-btn");
+      const disc = document.getElementById("vinyl-disc");
+      const eq = document.getElementById("eq-bars");
+      const label = document.getElementById("music-status-label");
+
+      btn.textContent = playing ? "❚❚" : "▶";
+      if (playing) {
+        disc.classList.add("vinyl-spinning");
+        eq.classList.add("eq-playing");
+      } else {
+        disc.classList.remove("vinyl-spinning");
+        eq.classList.remove("eq-playing");
+      }
+      if (labelText) label.textContent = labelText;
+    }
+
+    function startMusicAutomatically() {
+      if (isPlayingMusic) return;
+      const audioEl = document.getElementById("qubool-audio-player");
+      if (audioEl) {
+        audioEl.play().then(() => {
+          stopRomanticSynth();
+          updateMusicUI(true, "Playing: Qubool Hai — Haq");
+        }).catch(() => {
+          // If browser or sandbox blocks file playback, start soothing Web Audio melody
+          startRomanticSynth();
+          updateMusicUI(true, "Playing: Qubool Hai (Theme)");
+        });
+      }
+    }
+
+    function toggleMusicPlayback() {
+      const audioEl = document.getElementById("qubool-audio-player");
+      if (isPlayingMusic) {
+        if (audioEl) audioEl.pause();
+        stopRomanticSynth();
+        updateMusicUI(false, "Paused — Tap ▶ to resume");
+      } else {
+        startMusicAutomatically();
+      }
+    }
+
+    function handleCustomSongUpload(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const url = URL.createObjectURL(file);
+      const audioEl = document.getElementById("qubool-audio-player");
+      audioEl.src = url;
+      stopRomanticSynth();
+      audioEl.play().then(() => {
+        updateMusicUI(true, `Playing: ${file.name}`);
+        showToast(`🎵 Loaded "${file.name}"!`);
+      }).catch(() => {
+        updateMusicUI(false, `Ready: ${file.name}`);
+      });
+    }
+
+    /*************************************************************
+     * 3. STAGE NAVIGATION & PROGRESS TRAIL                      *
+     *************************************************************/
+    function updateNavPills() {
+      for (let i = 1; i <= 5; i++) {
+        const pill = document.getElementById(`nav-step-${i}`);
+        const lockIcon = pill.querySelector(".lock-icon");
+        const isUnlocked = appState.unlockedStages.includes(i);
+        const isCurrent = appState.currentStage === i;
+
+        if (lockIcon) {
+          lockIcon.textContent = isUnlocked ? "✦" : "🔒";
+        }
+
+        if (isCurrent) {
+          pill.className = "step-pill px-2.5 sm:px-3.5 py-1.5 rounded-full text-xs font-semibold flex items-center gap-1.5 transition-all bg-amber-400 text-slate-950 shadow-md";
+        } else if (isUnlocked) {
+          pill.className = "step-pill px-2.5 sm:px-3.5 py-1.5 rounded-full text-xs font-medium flex items-center gap-1.5 transition-all bg-white/15 text-amber-200 border border-amber-300/30 hover:bg-white/25 cursor-pointer";
+        } else {
+          pill.className = "step-pill px-2.5 sm:px-3.5 py-1.5 rounded-full text-xs font-medium flex items-center gap-1.5 transition-all bg-white/5 text-white/50 border border-white/10 cursor-not-allowed";
+        }
+      }
+    }
+
+    function navigateToStage(stageNum) {
+      if (!appState.unlockedStages.includes(stageNum)) {
+        showToast("🔒 Complete the current step's challenge to unlock this chapter!");
+        return;
+      }
+
+      appState.currentStage = stageNum;
+      saveState();
+
+      document.body.className = `theme-stage-${stageNum} min-h-screen relative selection:bg-rose-400 selection:text-white`;
+
+      document.querySelectorAll(".stage-section").forEach(sec => {
+        sec.classList.remove("active");
+      });
+      const target = document.getElementById(`stage-${stageNum}`);
+      if (target) target.classList.add("active");
+
+      updateNavPills();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+
+      if (stageNum === 1) resizeConstellationCanvas();
+      if (stageNum === 4 || stageNum === 5) spawnFloatingPetals(true);
+      else spawnFloatingPetals(false);
+      if (stageNum === 5) initFireworksCanvas();
+    }
+
+    function completeAndNext(currentStageNum) {
+      const nextStage = currentStageNum + 1;
+      if (nextStage <= 5 && !appState.unlockedStages.includes(nextStage)) {
+        appState.unlockedStages.push(nextStage);
+        saveState();
+      }
+      if (nextStage <= 5) {
+        navigateToStage(nextStage);
+      }
+    }
+
+    /*************************************************************
+     * 4. STAGE 1: INTERACTIVE HEART CONSTELLATION CANVAS        *
+     *************************************************************/
+    const starCanvas = document.getElementById("constellation-canvas");
+    const starCtx = starCanvas.getContext("2d");
+    let bgStars = [];
+    let shootingStars = [];
+    let connectedCount = 0;
+    let constellationSolved = false;
+
+    const heartNodes = [
+      { id: 1, x: 0.50, y: 0.36, label: "1" },
+      { id: 2, x: 0.30, y: 0.24, label: "2" },
+      { id: 3, x: 0.23, y: 0.50, label: "3" },
+      { id: 4, x: 0.50, y: 0.78, label: "4" },
+      { id: 5, x: 0.77, y: 0.50, label: "5" }
+    ];
+
+    function resizeConstellationCanvas() {
+      if (!starCanvas) return;
+      const rect = starCanvas.parentElement.getBoundingClientRect();
+      starCanvas.width = rect.width;
+      starCanvas.height = rect.height;
+
+      bgStars = Array.from({ length: 80 }, () => ({
+        x: Math.random() * starCanvas.width,
+        y: Math.random() * starCanvas.height,
+        r: Math.random() * 1.6 + 0.4,
+        alpha: Math.random(),
+        speed: Math.random() * 0.02 + 0.005
+      }));
+    }
+
+    function drawConstellationLoop() {
+      if (appState.currentStage === 1 && starCanvas.width > 0) {
+        const w = starCanvas.width;
+        const h = starCanvas.height;
+        starCtx.clearRect(0, 0, w, h);
+
+        bgStars.forEach(s => {
+          s.alpha += s.speed;
+          const opacity = 0.3 + Math.abs(Math.sin(s.alpha)) * 0.7;
+          starCtx.beginPath();
+          starCtx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+          starCtx.fillStyle = `rgba(255, 244, 214, ${opacity})`;
+          starCtx.fill();
+        });
+
+        shootingStars.forEach((ss, idx) => {
+          ss.x += ss.vx;
+          ss.y += ss.vy;
+          ss.life -= 0.018;
+          if (ss.life <= 0) {
+            shootingStars.splice(idx, 1);
+            return;
+          }
+          const grad = starCtx.createLinearGradient(ss.x, ss.y, ss.x - ss.vx * 8, ss.y - ss.vy * 8);
+          grad.addColorStop(0, `rgba(255, 224, 140, ${ss.life})`);
+          grad.addColorStop(1, "rgba(255, 107, 139, 0)");
+          starCtx.strokeStyle = grad;
+          starCtx.lineWidth = 2.5;
+          starCtx.beginPath();
+          starCtx.moveTo(ss.x, ss.y);
+          starCtx.lineTo(ss.x - ss.vx * 8, ss.y - ss.vy * 8);
+          starCtx.stroke();
+        });
+
+        if (connectedCount > 1) {
+          starCtx.save();
+          starCtx.strokeStyle = constellationSolved ? "#ff6b8b" : "#f3c677";
+          starCtx.lineWidth = constellationSolved ? 3.5 : 2.5;
+          starCtx.shadowColor = constellationSolved ? "#ff6b8b" : "#f3c677";
+          starCtx.shadowBlur = 15;
+          starCtx.beginPath();
+
+          for (let i = 0; i < connectedCount; i++) {
+            const pt = heartNodes[i];
+            const px = pt.x * w;
+            const py = pt.y * h;
+            if (i === 0) starCtx.moveTo(px, py);
+            else starCtx.lineTo(px, py);
+          }
+
+          if (constellationSolved) {
+            starCtx.quadraticCurveTo(0.70 * w, 0.24 * h, heartNodes[0].x * w, heartNodes[0].y * h);
+          }
+          starCtx.stroke();
+          starCtx.restore();
+        }
+
+        const time = Date.now() * 0.004;
+        heartNodes.forEach((node, index) => {
+          const nx = node.x * w;
+          const ny = node.y * h;
+          const isConnected = index < connectedCount;
+          const isNextTarget = index === connectedCount && !constellationSolved;
+          const pulse = isNextTarget ? Math.sin(time) * 4 + 14 : 11;
+
+          const halo = starCtx.createRadialGradient(nx, ny, 2, nx, ny, pulse * 1.9);
+          halo.addColorStop(0, isConnected ? "rgba(255, 107, 139, 0.95)" : "rgba(243, 198, 119, 0.9)");
+          halo.addColorStop(1, "rgba(243, 198, 119, 0)");
+          starCtx.fillStyle = halo;
+          starCtx.beginPath();
+          starCtx.arc(nx, ny, pulse * 1.9, 0, Math.PI * 2);
+          starCtx.fill();
+
+          starCtx.beginPath();
+          starCtx.arc(nx, ny, isNextTarget ? 11 : 9, 0, Math.PI * 2);
+          starCtx.fillStyle = isConnected ? "#ff6b8b" : (isNextTarget ? "#f3c677" : "#1e1936");
+          starCtx.fill();
+          starCtx.lineWidth = 2;
+          starCtx.strokeStyle = "#fff";
+          starCtx.stroke();
+
+          starCtx.fillStyle = isConnected || isNextTarget ? "#0B0914" : "#f3c677";
+          starCtx.font = "bold 11px 'Plus Jakarta Sans', sans-serif";
+          starCtx.textAlign = "center";
+          starCtx.textBaseline = "middle";
+          starCtx.fillText(node.label, nx, ny);
+        });
+      }
+      requestAnimationFrame(drawConstellationLoop);
+    }
+
+    function handleStarCanvasTap(clientX, clientY) {
+      if (constellationSolved) return;
+      const rect = starCanvas.getBoundingClientRect();
+      const x = clientX - rect.left;
+      const y = clientY - rect.top;
+
+      startMusicAutomatically();
+
+      const targetNode = heartNodes[connectedCount];
+      if (!targetNode) return;
+
+      const tx = targetNode.x * starCanvas.width;
+      const ty = targetNode.y * starCanvas.height;
+      const dist = Math.hypot(x - tx, y - ty);
+
+      if (dist <= 42) {
+        connectedCount++;
+        shootingStars.push({
+          x: tx,
+          y: ty,
+          vx: (Math.random() - 0.5) * 10,
+          vy: (Math.random() - 0.5) * 10,
+          life: 1
+        });
+
+        if (connectedCount < heartNodes.length) {
+          document.getElementById("star-progress-text").textContent =
+            `Star #${connectedCount} lit! Now tap Star #${connectedCount + 1}`;
+        } else {
+          unlockConstellationSuccess();
+        }
+      } else {
+        showToast(`✨ Tap glowing Star #${connectedCount + 1} next!`);
+      }
+    }
+
+    starCanvas.addEventListener("click", (e) => handleStarCanvasTap(e.clientX, e.clientY));
+    starCanvas.addEventListener("touchstart", (e) => {
+      if (e.touches.length > 0) {
+        e.preventDefault();
+        handleStarCanvasTap(e.touches[0].clientX, e.touches[0].clientY);
+      }
+    }, { passive: false });
+
+    function unlockConstellationSuccess() {
+      constellationSolved = true;
+      connectedCount = heartNodes.length;
+      document.getElementById("star-progress-text").textContent =
+        "💖 Heart Constellation Complete! Music & Memories Unlocked!";
+      document.getElementById("stage-1-unlocked-cta").classList.remove("hidden");
+
+      for (let i = 0; i < 18; i++) {
+        setTimeout(() => {
+          shootingStars.push({
+            x: Math.random() * starCanvas.width * 0.6,
+            y: Math.random() * starCanvas.height * 0.4,
+            vx: 8 + Math.random() * 6,
+            vy: 4 + Math.random() * 5,
+            life: 1
+          });
+        }, i * 110);
+      }
+
+      if (!appState.unlockedStages.includes(2)) {
+        appState.unlockedStages.push(2);
+        saveState();
+        updateNavPills();
+      }
+      showToast("✨ Constellation unlocked & 'Qubool Hai' is playing!");
+    }
+
+    function quickUnlockWithHeart() {
+      startMusicAutomatically();
+      unlockConstellationSuccess();
+    }
+
+    /*************************************************************
+     * 5. STAGE 2: POLAROID GALLERY WITH EMBEDDED PHOTOS         *
+     *************************************************************/
+    const flippedSet = new Set();
+
+    function renderPolaroids() {
+      const grid = document.getElementById("polaroid-grid");
+      grid.innerHTML = "";
+
+      appState.polaroids.forEach((item, idx) => {
+        const card = document.createElement("div");
+        card.className = "perspective-1000 h-[390px] cursor-pointer group";
+        card.onclick = (e) => {
+          if (e.target.closest(".upload-trigger")) return;
+          card.classList.toggle("polaroid-flipped");
+          flippedSet.add(idx);
+          document.getElementById("flipped-counter").textContent = `${flippedSet.size} / 4`;
+        };
+
+        const imgRotationClass = item.rotateUpright ? "rotate-photo-upright" : "";
+
+        card.innerHTML = `
+          <div class="preserve-3d relative w-full h-full rounded-2xl shadow-xl">
+            <!-- FRONT OF POLAROID -->
+            <div class="backface-hidden absolute inset-0 bg-white rounded-2xl p-3.5 pb-5 flex flex-col justify-between border border-amber-900/10 shadow-lg">
+              <div class="relative w-full h-64 rounded-xl overflow-hidden bg-stone-100 flex items-center justify-center">
+                <img
+                  src="${item.image}"
+                  alt="${item.title}"
+                  class="w-full h-full object-cover ${imgRotationClass} transition-transform duration-500"
+                  onerror="this.src='https://placehold.co/400x500/f7e3d4/3a261d?text=Sweet+Memory+${idx + 1}'"
+                />
+                <label class="upload-trigger absolute bottom-2 right-2 px-2.5 py-1 rounded-full bg-black/60 hover:bg-black/85 text-white text-[10px] font-medium backdrop-blur-sm cursor-pointer transition opacity-85 hover:opacity-100 flex items-center gap-1">
+                  <span>📷 Swap</span>
+                  <input type="file" accept="image/*" onchange="uploadPolaroidPhoto(event, ${idx})" class="hidden" />
+                </label>
+              </div>
+              <div class="pt-3 text-center">
+                <p class="font-script text-2xl text-[#2d1b12] leading-tight">${item.title}</p>
+                <p class="text-[11px] uppercase tracking-wider text-amber-800/75 mt-0.5">${item.date} • Tap to Flip ↻</p>
+              </div>
+            </div>
+
+            <!-- BACK OF POLAROID (HIDDEN NOTE) -->
+            <div class="backface-hidden rotate-y-180 absolute inset-0 bg-[#fff9f0] rounded-2xl p-6 flex flex-col justify-between border-2 border-rose-300/60 shadow-xl text-[#3a261d]">
+              <div class="flex items-center justify-between border-b border-amber-900/15 pb-2">
+                <span class="text-[11px] font-bold uppercase tracking-widest text-rose-700">Secret Memory #${idx + 1}</span>
+                <span class="text-sm">💌</span>
+              </div>
+              <p class="font-letter italic text-lg sm:text-xl leading-relaxed text-center my-auto">
+                "${item.secretNote}"
+              </p>
+              <div class="text-center text-[11px] text-amber-900/60 pt-2 border-t border-amber-900/10">
+                Tap again to view photo ↺
+              </div>
+            </div>
+          </div>
+        `;
+
+        grid.appendChild(card);
+      });
+    }
+
+    function uploadPolaroidPhoto(event, index) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function (e) {
+        const img = new Image();
+        img.onload = function () {
+          const canvas = document.createElement("canvas");
+          const maxDim = 650;
+          let w = img.width;
+          let h = img.height;
+          if (w > maxDim || h > maxDim) {
+            if (w > h) { h = (h / w) * maxDim; w = maxDim; }
+            else { w = (w / h) * maxDim; h = maxDim; }
+          }
+          canvas.width = w;
+          canvas.height = h;
+          canvas.getContext("2d").drawImage(img, 0, 0, w, h);
+          appState.polaroids[index].image = canvas.toDataURL("image/jpeg", 0.82);
+          appState.polaroids[index].rotateUpright = false;
+          appState.polaroids[index].customUploaded = true;
+          saveState();
+          renderPolaroids();
+          showToast("📸 Photo updated on your Polaroid!");
+        };
+        img.src = e.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    /*************************************************************
+     * 6. STAGE 3: WAX-SEALED ENVELOPES & INK REVEAL             *
+     *************************************************************/
+    let currentEnvelopeIdx = 0;
+    let sealMeltTimer = null;
+    let sealProgress = 0;
+    let typewriterTimer = null;
+
+    function selectEnvelope(idx) {
+      currentEnvelopeIdx = idx;
+      document.querySelectorAll(".env-tab").forEach((btn, i) => {
+        if (i === idx) {
+          btn.className = "env-tab px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-amber-300 text-stone-950 shadow-lg transition";
+        } else {
+          btn.className = "env-tab px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-white/10 text-amber-100 border border-white/15 hover:bg-white/15 transition";
+        }
+      });
+
+      resealEnvelope();
+      document.getElementById("envelope-front-title").textContent = appState.envelopes[idx].title;
+    }
+
+    function startMeltSeal() {
+      const circle = document.getElementById("seal-progress-circle");
+      sealProgress = 0;
+      clearInterval(sealMeltTimer);
+      sealMeltTimer = setInterval(() => {
+        sealProgress += 8;
+        const offset = 289 - (289 * Math.min(sealProgress, 100)) / 100;
+        circle.style.strokeDashoffset = offset;
+        if (sealProgress >= 100) {
+          clearInterval(sealMeltTimer);
+          openUnfoldedLetter();
+        }
+      }, 35);
+    }
+
+    function cancelMeltSeal() {
+      clearInterval(sealMeltTimer);
+      const circle = document.getElementById("seal-progress-circle");
+      if (circle && sealProgress < 100) {
+        circle.style.strokeDashoffset = 289;
+      }
+    }
+
+    function instantBreakSeal() {
+      clearInterval(sealMeltTimer);
+      openUnfoldedLetter();
+    }
+
+    function openUnfoldedLetter() {
+      const env = appState.envelopes[currentEnvelopeIdx];
+      document.getElementById("sealed-envelope-view").classList.add("hidden");
+      const letterView = document.getElementById("unfolded-letter-view");
+      letterView.classList.remove("hidden");
+
+      document.getElementById("letter-date-label").textContent = env.date;
+      document.getElementById("letter-salutation").textContent =
+        env.salutation.replace("My Dearest Love", `My Dearest ${appState.herName}`);
+      document.getElementById("letter-signature").textContent = appState.yourName;
+
+      const bodyEl = document.getElementById("letter-body-text");
+      bodyEl.textContent = "";
+      clearInterval(typewriterTimer);
+      let charIndex = 0;
+      const fullText = env.body;
+
+      typewriterTimer = setInterval(() => {
+        bodyEl.textContent += fullText.charAt(charIndex);
+        charIndex++;
+        if (charIndex >= fullText.length) {
+          clearInterval(typewriterTimer);
+        }
+      }, 18);
+    }
+
+    function resealEnvelope() {
+      clearInterval(typewriterTimer);
+      document.getElementById("unfolded-letter-view").classList.add("hidden");
+      document.getElementById("sealed-envelope-view").classList.remove("hidden");
+      const circle = document.getElementById("seal-progress-circle");
+      if (circle) circle.style.strokeDashoffset = 289;
+    }
+
+    /*************************************************************
+     * 7. STAGE 4: POETRY ANTHOLOGY & FOCUS VIEW MODAL           *
+     *************************************************************/
+    let activeSpotlightIdx = 0;
+
+    function renderPoetry() {
+      const grid = document.getElementById("poetry-grid");
+      grid.innerHTML = "";
+
+      appState.poems.forEach((poem, idx) => {
+        const card = document.createElement("div");
+        const isInitiallyOpen = idx === 0;
+        card.className = "rounded-3xl p-6 sm:p-7 bg-white/10 backdrop-blur-lg border border-purple-200/20 hover:border-rose-300/50 shadow-xl transition-all duration-500 cursor-pointer flex flex-col justify-between group";
+        card.onclick = (e) => {
+          if (e.target.closest(".spotlight-trigger")) return;
+          const body = card.querySelector(".poem-full-verses");
+          const hint = card.querySelector(".poem-tap-hint");
+          body.classList.toggle("hidden");
+          hint.textContent = body.classList.contains("hidden") ? "Tap to unfold verses 🌸" : "Unfolded in ink ✨";
+        };
+
+        card.innerHTML = `
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-0.5 rounded-full bg-rose-400/20 text-rose-200 text-[11px] font-medium">${poem.tag}</span>
+              <button
+                type="button"
+                onclick="openPoetrySpotlight(${idx})"
+                class="spotlight-trigger px-2.5 py-1 rounded-full bg-amber-300/15 hover:bg-amber-300/30 border border-amber-300/30 text-amber-200 text-[11px] font-medium transition flex items-center gap-1"
+                title="Read in Fullscreen Focus View"
+              >
+                <span>✨ Focus View</span>
+              </button>
+            </div>
+            <h3 class="font-devanagari-title text-2xl sm:text-3xl text-amber-100 tracking-wide pt-1">${poem.title}</h3>
+            <p class="font-devanagari-body italic text-sm text-purple-200/80">"${poem.preview}"</p>
+            <div class="poem-full-verses ${isInitiallyOpen ? "" : "hidden"} pt-4 border-t border-white/15 font-devanagari-body text-base sm:text-[17px] leading-[1.95] text-rose-50 whitespace-pre-line">
+              ${poem.verses}
+            </div>
+          </div>
+          <div class="pt-5 mt-4 border-t border-white/10 text-xs text-amber-200/85 font-medium flex items-center justify-between">
+            <span class="poem-tap-hint">${isInitiallyOpen ? "Unfolded in ink ✨" : "Tap to unfold verses 🌸"}</span>
+            <span class="text-rose-300 group-hover:scale-125 transition">🌹 #${idx + 1}</span>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    function openPoetrySpotlight(idx) {
+      activeSpotlightIdx = idx;
+      const poem = appState.poems[idx];
+      document.getElementById("spotlight-poem-tag").textContent = poem.tag;
+      document.getElementById("spotlight-poem-title").textContent = poem.title;
+      document.getElementById("spotlight-poem-verses").textContent = poem.verses;
+      document.getElementById("spotlight-poem-counter").textContent = `${idx + 1} / ${appState.poems.length}`;
+
+      const modal = document.getElementById("poetry-spotlight-modal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+      startMusicAutomatically();
+    }
+
+    function closePoetrySpotlight() {
+      const modal = document.getElementById("poetry-spotlight-modal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    function navigateSpotlightPoem(delta) {
+      const total = appState.poems.length;
+      activeSpotlightIdx = (activeSpotlightIdx + delta + total) % total;
+      openPoetrySpotlight(activeSpotlightIdx);
+    }
+
+    function spawnFloatingPetals(enable) {
+      const container = document.getElementById("petals-container");
+      container.innerHTML = "";
+      if (!enable) return;
+
+      for (let i = 0; i < 16; i++) {
+        const petal = document.createElement("div");
+        petal.className = "petal text-base sm:text-lg opacity-70";
+        petal.textContent = i % 3 === 0 ? "🌸" : (i % 3 === 1 ? "🌹" : "✦");
+        petal.style.left = `${Math.random() * 100}vw`;
+        petal.style.animationDuration = `${8 + Math.random() * 9}s`;
+        petal.style.animationDelay = `${Math.random() * 6}s`;
+        container.appendChild(petal);
+      }
+    }
+
+    /*************************************************************
+     * 8. STAGE 5: CANDLE BLOWING & CELEBRATION FIREWORKS        *
+     *************************************************************/
+    let candlesBlown = false;
+    let fwParticles = [];
+    let fwAnimStarted = false;
+
+    function blowOutCandles() {
+      if (candlesBlown) {
+        launchFireworkBurst();
+        return;
+      }
+      candlesBlown = true;
+
+      document.querySelectorAll(".candle-flame").forEach(flame => {
+        flame.style.opacity = "0";
+        flame.style.transform = "scale(0.1) translateY(-12px)";
+      });
+
+      document.getElementById("cake-instruction").textContent =
+        "🎉 Wish sent to the stars! May every dream you hold come true!";
+      document.getElementById("blow-controls").classList.add("hidden");
+      document.getElementById("final-keepsake-card").classList.remove("hidden");
+
+      startMusicAutomatically();
+      launchFireworkBurst();
+      setTimeout(launchFireworkBurst, 600);
+      setTimeout(launchFireworkBurst, 1300);
+      showToast("🎂 Happy Birthday! Your wish is written in the stars!");
+    }
+
+    async function enableMicBlowDetection() {
+      try {
+        const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+        const ctx = new (window.AudioContext || window.webkitAudioContext)();
+        const mic = ctx.createMediaStreamSource(stream);
+        const analyser = ctx.createAnalyser();
+        analyser.fftSize = 256;
+        mic.connect(analyser);
+
+        const dataArray = new Uint8Array(analyser.frequencyBinCount);
+        showToast("🎙️ Blow gently toward your microphone now!");
+
+        const checkVolume = () => {
+          if (candlesBlown) {
+            stream.getTracks().forEach(t => t.stop());
+            return;
+          }
+          analyser.getByteFrequencyData(dataArray);
+          const avg = dataArray.reduce((a, b) => a + b, 0) / dataArray.length;
+          if (avg > 52) {
+            stream.getTracks().forEach(t => t.stop());
+            blowOutCandles();
+            return;
+          }
+          requestAnimationFrame(checkVolume);
+        };
+        checkVolume();
+      } catch (e) {
+        showToast("🎙️ Mic unavailable — tap 'Blow Out Candles'!");
+      }
+    }
+
+    function initFireworksCanvas() {
+      const canvas = document.getElementById("fireworks-canvas");
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+      if (!fwAnimStarted) {
+        fwAnimStarted = true;
+        animateFireworksLoop();
+      }
+    }
+
+    function launchFireworkBurst() {
+      const canvas = document.getElementById("fireworks-canvas");
+      if (!canvas.width) initFireworksCanvas();
+      const colors = ["#f3c677", "#ff6b8b", "#ffd1dc", "#a855f7", "#38bdf8", "#fde047"];
+
+      for (let b = 0; b < 4; b++) {
+        const cx = canvas.width * (0.2 + Math.random() * 0.6);
+        const cy = canvas.height * (0.15 + Math.random() * 0.4);
+        const color = colors[Math.floor(Math.random() * colors.length)];
+
+        for (let i = 0; i < 45; i++) {
+          const angle = (Math.PI * 2 * i) / 45;
+          const speed = 1.8 + Math.random() * 4.5;
+          fwParticles.push({
+            x: cx,
+            y: cy,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed,
+            alpha: 1,
+            color: color,
+            size: 2 + Math.random() * 2.2
+          });
+        }
+      }
+    }
+
+    function animateFireworksLoop() {
+      const canvas = document.getElementById("fireworks-canvas");
+      const ctx = canvas.getContext("2d");
+      if (appState.currentStage === 5 && canvas.width > 0) {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        fwParticles.forEach((p, idx) => {
+          p.x += p.vx;
+          p.y += p.vy;
+          p.vy += 0.045;
+          p.alpha -= 0.014;
+          if (p.alpha <= 0) {
+            fwParticles.splice(idx, 1);
+            return;
+          }
+          ctx.globalAlpha = p.alpha;
+          ctx.fillStyle = p.color;
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+          ctx.fill();
+        });
+        ctx.globalAlpha = 1;
+      }
+      requestAnimationFrame(animateFireworksLoop);
+    }
+
+    /*************************************************************
+     * 9. PERSONALIZATION MODAL CONTROLS                         *
+     *************************************************************/
+    function toggleCustomizeModal() {
+      const modal = document.getElementById("customize-modal");
+      const isHidden = modal.classList.contains("hidden");
+      if (isHidden) {
+        document.getElementById("custom-her-name").value = appState.herName;
+        document.getElementById("custom-your-name").value = appState.yourName;
+        document.getElementById("custom-letter-1").value = appState.envelopes[0].body;
+        modal.classList.remove("hidden");
+        modal.classList.add("flex");
+      } else {
+        modal.classList.add("hidden");
+        modal.classList.remove("flex");
+      }
+    }
+
+    function savePersonalization() {
+      const newHer = document.getElementById("custom-her-name").value.trim();
+      const newYour = document.getElementById("custom-your-name").value.trim();
+      const newLetter = document.getElementById("custom-letter-1").value.trim();
+
+      if (newHer) appState.herName = newHer;
+      if (newYour) appState.yourName = newYour;
+      if (newLetter) appState.envelopes[0].body = newLetter;
+
+      saveState();
+      applyNamesToDOM();
+      toggleCustomizeModal();
+      showToast("✨ Personalized details saved!");
+    }
+
+    function resetAllPersonalization() {
+      localStorage.removeItem("birthday_stars_ink_v3");
+      appState = JSON.parse(JSON.stringify(defaultData));
+      applyNamesToDOM();
+      renderPolaroids();
+      renderPoetry();
+      navigateToStage(1);
+      toggleCustomizeModal();
+      showToast("↺ Reset to original romantic defaults.");
+    }
+
+    /*************************************************************
+     * 10. INITIALIZATION ON WINDOW LOAD                         *
+     *************************************************************/
+    window.addEventListener("resize", () => {
+      resizeConstellationCanvas();
+      if (appState.currentStage === 5) initFireworksCanvas();
+    });
+
+    window.onload = function () {
+      applyNamesToDOM();
+      renderPolaroids();
+      renderPoetry();
+      resizeConstellationCanvas();
+      drawConstellationLoop();
+
+      navigateToStage(appState.currentStage || 1);
+
+      const params = new URLSearchParams(window.location.search);
+      if (params.get("edit") === "true") {
+        toggleCustomizeModal();
+      }
+    };
+  </script>
+
+</body></html>
